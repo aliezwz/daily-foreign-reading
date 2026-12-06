@@ -1,0 +1,546 @@
+{
+  "ai": {
+    "lemma": "artificial intelligence",
+    "phonetic": "/ˌeɪ ˈaɪ/",
+    "partOfSpeech": "noun",
+    "zhMeaning": "人工智能",
+    "enDefinition": "Computer systems that perform tasks which normally require human intelligence.",
+    "example": "Zhou Jian is using AI-generated models to showcase designs."
+  },
+  "ftp": {
+    "lemma": "free trade port",
+    "phonetic": "/friː treɪd pɔːrt/",
+    "partOfSpeech": "noun",
+    "zhMeaning": "自由贸易港",
+    "enDefinition": "A port area with especially open trade, investment and customs policies.",
+    "example": "The Hainan FTP is helping companies reach overseas customers."
+  },
+  "haikou": {
+    "lemma": "Haikou",
+    "phonetic": "/ˈhaɪˈkoʊ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "海口，海南省省会",
+    "enDefinition": "The capital city of Hainan province in southern China.",
+    "example": "The startup moved its team to Haikou."
+  },
+  "hainan": {
+    "lemma": "Hainan",
+    "phonetic": "/ˈhaɪˈnæn/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "海南",
+    "enDefinition": "An island province in southern China.",
+    "example": "Hainan has seen solid progress since customs operations began."
+  },
+  "fullsing": {
+    "lemma": "Fullsing",
+    "phonetic": "/fʊl sɪŋ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "复兴城，海口互联网产业园名称",
+    "enDefinition": "The Fullsing Internet Industrial Park in Haikou.",
+    "example": "The company put down roots in Fullsing."
+  },
+  "gengniu": {
+    "lemma": "Gengniu",
+    "phonetic": "/gʌŋ njuː/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "耕牛，本文公司名称的一部分",
+    "enDefinition": "Part of the name of a Hainan-based technology startup.",
+    "example": "Hainan Gengniu Network Technology moved to the park."
+  },
+  "zhou": {
+    "lemma": "Zhou",
+    "phonetic": "/dʒoʊ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "周，中文姓氏",
+    "enDefinition": "A Chinese surname used here for Zhou Jian.",
+    "example": "Zhou told customers online."
+  },
+  "jian": {
+    "lemma": "Jian",
+    "phonetic": "/dʒiːˈæn/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "健，中文名字",
+    "enDefinition": "Part of the Chinese given name Zhou Jian.",
+    "example": "Zhou Jian is the company's general manager."
+  },
+  "boao": {
+    "lemma": "Boao",
+    "phonetic": "/baʊ aʊ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "博鳌",
+    "enDefinition": "A town in Hainan known for the Boao Forum.",
+    "example": "The figures were released during the Boao Forum for Entrepreneurs."
+  },
+  "zhejiang": {
+    "lemma": "Zhejiang",
+    "phonetic": "/dʒɜː dʒɑːŋ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "浙江",
+    "enDefinition": "A province in eastern China.",
+    "example": "Shaoxing is a city in Zhejiang province."
+  },
+  "shaoxing": {
+    "lemma": "Shaoxing",
+    "phonetic": "/ʃaʊ ʃɪŋ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "绍兴",
+    "enDefinition": "A city in eastern China known for its cultural heritage.",
+    "example": "Calligraphy students visited Shaoxing."
+  },
+  "sanya": {
+    "lemma": "Sanya",
+    "phonetic": "/sɑːn jɑː/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "三亚",
+    "enDefinition": "A coastal city in Hainan.",
+    "example": "Zijin Mining moved its overseas operations center to Sanya."
+  },
+  "zijin": {
+    "lemma": "Zijin",
+    "phonetic": "/ziː dʒɪn/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "紫金，本文公司名称的一部分",
+    "enDefinition": "Part of the name of Zijin Mining Group.",
+    "example": "Zijin Mining expanded its presence in Hainan."
+  },
+  "venturepharm": {
+    "lemma": "Venturepharm",
+    "phonetic": "/ˈventʃər fɑːrm/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "先声药业",
+    "enDefinition": "A pharmaceutical company operating in Hainan.",
+    "example": "Venturepharm sold medicine under the new policy."
+  },
+  "drugmakers": {
+    "lemma": "drugmaker",
+    "phonetic": "/ˈdrʌɡˌmeɪkər/",
+    "partOfSpeech": "noun",
+    "zhMeaning": "制药企业",
+    "enDefinition": "A company that manufactures medicines.",
+    "example": "MNC drugmakers often work with local partners."
+  },
+  "totaled": {
+    "lemma": "total",
+    "phonetic": "/ˈtoʊtəl/",
+    "partOfSpeech": "verb",
+    "zhMeaning": "总计达到",
+    "enDefinition": "Reached a particular total.",
+    "example": "Zero-tariff imports totaled 4.29 billion yuan."
+  },
+  "gsk": {
+    "lemma": "GSK",
+    "phonetic": "/ˌdʒiː es ˈkeɪ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "葛兰素史克，英国制药公司",
+    "enDefinition": "A British multinational pharmaceutical company.",
+    "example": "GSK developed a hepatitis B treatment."
+  },
+  "mnc": {
+    "lemma": "multinational corporation",
+    "phonetic": "/ˌem en ˈsiː/",
+    "partOfSpeech": "noun",
+    "zhMeaning": "跨国公司",
+    "enDefinition": "A company that operates in several countries.",
+    "example": "MNC drugmakers often work with local partners."
+  },
+  "bepirovirsen": {
+    "lemma": "bepirovirsen",
+    "phonetic": "/bɛpɪroʊˈvɜːrsən/",
+    "partOfSpeech": "noun",
+    "zhMeaning": "贝普若韦生，一种乙肝治疗药物",
+    "enDefinition": "An experimental medicine approved for chronic hepatitis B.",
+    "example": "Bepirovirsen received marketing approval in China."
+  },
+  "chia": {
+    "lemma": "Chia Tai Tianqing",
+    "phonetic": "/tʃiːə taɪ tjɛn tʃɪŋ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "正大天晴，本文医药企业名称的一部分",
+    "enDefinition": "Part of the name of a Chinese pharmaceutical company.",
+    "example": "Chia Tai Tianqing handles distribution for GSK."
+  },
+  "tianqing": {
+    "lemma": "Chia Tai Tianqing",
+    "phonetic": "/tʃiːə taɪ tjɛn tʃɪŋ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "正大天晴，中国医药企业",
+    "enDefinition": "A subsidiary of Sino Biopharmaceutical.",
+    "example": "Chia Tai Tianqing will promote the medicine."
+  },
+  "sino": {
+    "lemma": "Sino Biopharmaceutical",
+    "phonetic": "/ˈsaɪnoʊ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "中国生物制药",
+    "enDefinition": "A Hong Kong-listed pharmaceutical company.",
+    "example": "Sino Biopharmaceutical expanded its partnership with GSK."
+  },
+  "innovent": {
+    "lemma": "Innovent",
+    "phonetic": "/ˈɪnoʊvənt/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "信达生物",
+    "enDefinition": "A Chinese biopharmaceutical company.",
+    "example": "Innovent obtained rights to two cancer medicines."
+  },
+  "biopharmaceutical": {
+    "lemma": "biopharmaceutical",
+    "phonetic": "/ˌbaɪoʊˌfɑːrməˈsuːtɪkəl/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "生物制药的",
+    "enDefinition": "Relating to medicines produced using biological processes.",
+    "example": "Sino Biopharmaceutical is a major drugmaker."
+  },
+  "tse": {
+    "lemma": "Tse",
+    "phonetic": "/tseɪ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "谢，中文姓氏的英文拼写",
+    "enDefinition": "The surname of Sino Biopharmaceutical's CEO.",
+    "example": "Eric Tse is the chief executive."
+  },
+  "uob": {
+    "lemma": "UOB Kay Hian",
+    "phonetic": "/ˌjuː oʊ ˈbiː keɪ haɪən/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "大华继显，券商名称",
+    "enDefinition": "A brokerage firm based in Singapore.",
+    "example": "Analysts at UOB Kay Hian published a report."
+  },
+  "hian": {
+    "lemma": "UOB Kay Hian",
+    "phonetic": "/keɪ haɪən/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "大华继显，券商名称的一部分",
+    "enDefinition": "Part of a Singapore-based brokerage's name.",
+    "example": "UOB Kay Hian analysts reviewed the company."
+  },
+  "hengrui": {
+    "lemma": "Hengrui",
+    "phonetic": "/hʌŋ ruːi/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "恒瑞医药",
+    "enDefinition": "A major Chinese pharmaceutical company.",
+    "example": "Hengrui is testing a hepatitis B treatment."
+  },
+  "cosunter": {
+    "lemma": "Cosunter",
+    "phonetic": "/koʊ sʌntər/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "广生堂，本文医药企业名称",
+    "enDefinition": "A Chinese pharmaceutical company.",
+    "example": "Cosunter completed enrollment for a trial."
+  },
+  "rna": {
+    "lemma": "RNA",
+    "phonetic": "/ˌɑːr en ˈeɪ/",
+    "partOfSpeech": "noun",
+    "zhMeaning": "核糖核酸",
+    "enDefinition": "A molecule that carries genetic information and helps build proteins.",
+    "example": "Hengrui developed an RNA-targeting treatment."
+  },
+  "dna": {
+    "lemma": "DNA",
+    "phonetic": "/ˌdiː en ˈeɪ/",
+    "partOfSpeech": "noun",
+    "zhMeaning": "脱氧核糖核酸",
+    "enDefinition": "The molecule that carries genetic information in living organisms.",
+    "example": "Tests look for viral DNA after treatment."
+  },
+  "unesco": {
+    "lemma": "UNESCO",
+    "phonetic": "/juːˈneskoʊ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "联合国教科文组织",
+    "enDefinition": "The United Nations agency for education, science and culture.",
+    "example": "UNESCO recognizes calligraphy as cultural heritage."
+  },
+  "nicolas": {
+    "lemma": "Nicolas",
+    "phonetic": "/nɪkəˈlɑː/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "尼古拉，男子名",
+    "enDefinition": "A male given name.",
+    "example": "Nicolas Murisier practices calligraphy every day."
+  },
+  "murisier": {
+    "lemma": "Murisier",
+    "phonetic": "/mʊrɪˈzjeɪ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "穆里西耶，瑞士姓氏",
+    "enDefinition": "The surname of a Swiss veterinary ophthalmologist.",
+    "example": "Murisier describes calligraphy as hand training."
+  },
+  "dagmar": {
+    "lemma": "Dagmar",
+    "phonetic": "/ˈdɑːgmɑːr/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "达格玛，女子名",
+    "enDefinition": "A female given name.",
+    "example": "Dagmar Anex studies Chinese calligraphy."
+  },
+  "anex": {
+    "lemma": "Anex",
+    "phonetic": "/əˈnɛks/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "阿内克斯，瑞士姓氏",
+    "enDefinition": "The surname of a Swiss calligraphy student.",
+    "example": "Anex compares calligraphy to a wild duck."
+  },
+  "musy": {
+    "lemma": "Musy",
+    "phonetic": "/mjuːˈziː/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "穆西，瑞士姓氏",
+    "enDefinition": "The surname of a Swiss architect.",
+    "example": "Musy recovered with the help of calligraphy."
+  },
+  "lanting": {
+    "lemma": "Lanting",
+    "phonetic": "/lɑːn tɪŋ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "兰亭",
+    "enDefinition": "A historic site and the name of Shaoxing University's calligraphy school.",
+    "example": "The Lanting Academy teaches students overseas."
+  },
+  "lavanyaa": {
+    "lemma": "Lavanyaa",
+    "phonetic": "/lʌvʌnjɑː/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "拉瓦尼亚，女子名",
+    "enDefinition": "A female given name.",
+    "example": "Lavanyaa Tandukar is a student from Nepal."
+  },
+  "tandukar": {
+    "lemma": "Tandukar",
+    "phonetic": "/tʌndʊkɑːr/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "坦杜卡尔，尼泊尔姓氏",
+    "enDefinition": "The surname of a student from Nepal.",
+    "example": "Tandukar attended calligraphy classes."
+  },
+  "jilin": {
+    "lemma": "Jilin",
+    "phonetic": "/dʒiː lɪn/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "吉林",
+    "enDefinition": "A province in northeastern China.",
+    "example": "Jilin University runs calligraphy classes."
+  },
+  "jianhui": {
+    "lemma": "Jianhui",
+    "phonetic": "/dʒiːæn hweɪ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "建辉，中文名字",
+    "enDefinition": "Part of the Chinese given name Wu Jianhui.",
+    "example": "Wu Jianhui is an executive vice-president of Zijin Mining."
+  },
+  "shilong": {
+    "lemma": "Shilong",
+    "phonetic": "/ʃiː lʊŋ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "仕龙，中文名字",
+    "enDefinition": "Part of the Chinese given name Sun Shilong.",
+    "example": "Sun Shilong leads the Lanting School of Calligraphy."
+  },
+  "wanru": {
+    "lemma": "Wanru",
+    "phonetic": "/wɑːn ruː/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "婉如，中文名字",
+    "enDefinition": "Part of the Chinese given name Feng Wanru.",
+    "example": "Feng Wanru teaches calligraphy at Jilin University."
+  },
+  "xiaozhuan": {
+    "lemma": "xiaozhuan",
+    "phonetic": "/ʃaʊ dʒwæn/",
+    "partOfSpeech": "noun",
+    "zhMeaning": "小篆",
+    "enDefinition": "An ancient form of Chinese seal script.",
+    "example": "Students copied dragon and horse in xiaozhuan."
+  },
+  "yue": {
+    "lemma": "Yue",
+    "phonetic": "/jweɪ/",
+    "partOfSpeech": "proper noun",
+    "zhMeaning": "越，指浙江一带或越剧",
+    "enDefinition": "A regional Chinese cultural term used in Yue Opera.",
+    "example": "The visitors watched Yue Opera in Shaoxing."
+  },
+  "ai-generated": {
+    "lemma": "AI-generated",
+    "phonetic": "/ˌeɪ ˈaɪ ˈdʒenəreɪtɪd/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "人工智能生成的",
+    "enDefinition": "Created by an artificial intelligence system.",
+    "example": "Zhou Jian uses AI-generated models to showcase designs."
+  },
+  "kong-listed": {
+    "lemma": "Hong Kong-listed",
+    "phonetic": "/hɒŋ kɒŋ ˈlɪstɪd/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "在香港上市的",
+    "enDefinition": "Listed on the Hong Kong stock exchange.",
+    "example": "Sino Biopharmaceutical is a Hong Kong-listed company."
+  },
+  "rna-targeting": {
+    "lemma": "RNA-targeting",
+    "phonetic": "/ˌɑːr en ˈeɪ ˈtɑːrɡɪtɪŋ/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "靶向 RNA 的",
+    "enDefinition": "Designed to act on a specific RNA molecule.",
+    "example": "Hengrui developed an RNA-targeting hepatitis B treatment."
+  },
+  "singapore-based": {
+    "lemma": "Singapore-based",
+    "phonetic": "/ˈsɪŋəpɔːr beɪst/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "总部位于新加坡的",
+    "enDefinition": "Headquartered or primarily operating from Singapore.",
+    "example": "UOB Kay Hian is a Singapore-based brokerage."
+  },
+  "all-around": {
+    "lemma": "all-around",
+    "phonetic": "/ˌɔːl əˈraʊnd/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "全方位的；全面的",
+    "enDefinition": "Covering many different aspects.",
+    "example": "Students experience Chinese culture in an all-around way."
+  },
+  "all-oral": {
+    "lemma": "all-oral",
+    "phonetic": "/ˌɔːl ˈɔːrəl/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "全部口服的",
+    "enDefinition": "Consisting entirely of medicines taken by mouth.",
+    "example": "The company tested an all-oral combination therapy."
+  },
+  "brush-and-stroke": {
+    "lemma": "brush-and-stroke",
+    "phonetic": "/brʌʃ ənd stroʊk/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "运笔练习的",
+    "enDefinition": "Relating to the basic movements of a brush.",
+    "example": "The course is more than a brush-and-stroke session."
+  },
+  "cross-border": {
+    "lemma": "cross-border",
+    "phonetic": "/ˌkrɔːs ˈbɔːrdər/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "跨境的",
+    "enDefinition": "Involving movement or activity across national borders.",
+    "example": "Compliant cross-border data flow supports the business."
+  },
+  "duty-free": {
+    "lemma": "duty-free",
+    "phonetic": "/ˌduːti ˈfriː/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "免税的",
+    "enDefinition": "Exempt from customs or excise duties.",
+    "example": "Duty-free island sales are part of the policy."
+  },
+  "five-and-a-half-year": {
+    "lemma": "five-and-a-half-year",
+    "phonetic": "/faɪv ənd ə hæf jɪr/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "为期五年半的",
+    "enDefinition": "Lasting for a period of five and a half years.",
+    "example": "The companies signed a five-and-a-half-year supply agreement."
+  },
+  "foreign-funded": {
+    "lemma": "foreign-funded",
+    "phonetic": "/ˈfɔːrən ˈfʌndɪd/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "外资的；由外资投资的",
+    "enDefinition": "Funded by investors from another country.",
+    "example": "Newly added foreign-funded enterprises increased."
+  },
+  "island-wide": {
+    "lemma": "island-wide",
+    "phonetic": "/ˈaɪlənd waɪd/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "全岛范围的",
+    "enDefinition": "Extending across the entire island.",
+    "example": "Hainan began island-wide special customs operations."
+  },
+  "liver-disease": {
+    "lemma": "liver-disease",
+    "phonetic": "/ˈlɪvər dɪˈziːz/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "肝病的",
+    "enDefinition": "Relating to a disease of the liver.",
+    "example": "The partnership supports a liver-disease team."
+  },
+  "mid-stage": {
+    "lemma": "mid-stage",
+    "phonetic": "/ˌmɪd ˈsteɪdʒ/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "中期的",
+    "enDefinition": "Relating to the middle phase of a research trial.",
+    "example": "Cosunter completed a mid-stage trial."
+  },
+  "out-licensing": {
+    "lemma": "out-licensing",
+    "phonetic": "/ˈaʊt ˌlaɪsənsɪŋ/",
+    "partOfSpeech": "noun",
+    "zhMeaning": "对外授权",
+    "enDefinition": "Granting another company rights to use technology or products.",
+    "example": "Out-licensing agreements increased the company's revenue."
+  },
+  "second-fastest": {
+    "lemma": "second-fastest",
+    "phonetic": "/ˌsekənd ˈfæstɪst/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "增速第二快的",
+    "enDefinition": "Ranking immediately behind the fastest in speed or growth.",
+    "example": "Hainan recorded the country's second-fastest growth rate."
+  },
+  "tariff-free": {
+    "lemma": "tariff-free",
+    "phonetic": "/ˈtærɪf friː/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "免关税的",
+    "enDefinition": "Not subject to an import or export tariff.",
+    "example": "Tariff-free domestic sales reached 910 million yuan."
+  },
+  "two-week": {
+    "lemma": "two-week",
+    "phonetic": "/tuː wiːk/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "为期两周的",
+    "enDefinition": "Lasting for two weeks.",
+    "example": "The group joined a two-week study tour."
+  },
+  "value-added": {
+    "lemma": "value-added",
+    "phonetic": "/ˈvæljuː ˈædɪd/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "加工增值的；附加值增加的",
+    "enDefinition": "Increased in value through processing or production.",
+    "example": "Value-added processed goods can be sold tax-free."
+  },
+  "vice-president": {
+    "lemma": "vice-president",
+    "phonetic": "/ˌvaɪs ˈprezɪdənt/",
+    "partOfSpeech": "noun",
+    "zhMeaning": "副总裁；副总经理",
+    "enDefinition": "A senior executive ranking below a president.",
+    "example": "Wu Jianhui is an executive vice-president."
+  },
+  "year-on-year": {
+    "lemma": "year-on-year",
+    "phonetic": "/jɪr ɒn jɪr/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "同比的；与上年同期相比的",
+    "enDefinition": "Compared with the same period in the previous year.",
+    "example": "Trade grew year-on-year."
+  },
+  "zero-tariff": {
+    "lemma": "zero-tariff",
+    "phonetic": "/ˈzɪroʊ ˈtærɪf/",
+    "partOfSpeech": "adjective",
+    "zhMeaning": "零关税的",
+    "enDefinition": "Subject to no import or export tariff.",
+    "example": "Zero-tariff imports totaled 4.29 billion yuan."
+  }
+}

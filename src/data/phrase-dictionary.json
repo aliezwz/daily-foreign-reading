@@ -1,0 +1,336 @@
+{
+  "competitive prices": {
+    "phrase": "competitive prices",
+    "zhMeaning": "有竞争力的价格",
+    "enDefinition": "Prices that compare favorably with those offered by other businesses."
+  },
+  "made up our minds": {
+    "phrase": "made up our minds",
+    "aliases": [
+      "make up our minds",
+      "make up one's mind"
+    ],
+    "zhMeaning": "下定决心",
+    "enDefinition": "Reached a firm decision to do something."
+  },
+  "make up our minds": {
+    "phrase": "made up our minds",
+    "aliases": [
+      "make up our minds",
+      "make up one's mind"
+    ],
+    "zhMeaning": "下定决心",
+    "enDefinition": "Reached a firm decision to do something."
+  },
+  "make up one mind": {
+    "phrase": "made up our minds",
+    "aliases": [
+      "make up our minds",
+      "make up one's mind"
+    ],
+    "zhMeaning": "下定决心",
+    "enDefinition": "Reached a firm decision to do something."
+  },
+  "put down roots": {
+    "phrase": "put down roots",
+    "zhMeaning": "扎根；在一个地方长期发展",
+    "enDefinition": "Settle permanently in a place or establish a lasting presence."
+  },
+  "cross-border data flow": {
+    "phrase": "cross-border data flow",
+    "zhMeaning": "跨境数据流动",
+    "enDefinition": "The movement of data across national or regional borders."
+  },
+  "policy dividends": {
+    "phrase": "policy dividends",
+    "zhMeaning": "政策红利",
+    "enDefinition": "Benefits created for businesses or society by government policies."
+  },
+  "at home and abroad": {
+    "phrase": "at home and abroad",
+    "zhMeaning": "在国内外",
+    "enDefinition": "In both domestic and foreign places."
+  },
+  "zero-tariff imports": {
+    "phrase": "zero-tariff imports",
+    "zhMeaning": "零关税进口",
+    "enDefinition": "Imported goods that are exempt from customs tariffs."
+  },
+  "tariff-free domestic sales": {
+    "phrase": "tariff-free domestic sales",
+    "zhMeaning": "免关税内销",
+    "enDefinition": "Sales within the domestic market that are exempt from tariffs."
+  },
+  "value-added processed goods": {
+    "phrase": "value-added processed goods",
+    "zhMeaning": "加工增值货物",
+    "enDefinition": "Goods whose value has increased through processing before sale."
+  },
+  "foreign-funded enterprises": {
+    "phrase": "foreign-funded enterprises",
+    "zhMeaning": "外资企业",
+    "enDefinition": "Enterprises funded by foreign investment."
+  },
+  "island-wide special customs operations": {
+    "phrase": "island-wide special customs operations",
+    "zhMeaning": "全岛封关运作",
+    "enDefinition": "Special customs arrangements covering the entire island."
+  },
+  "commercial expertise": {
+    "phrase": "commercial expertise",
+    "zhMeaning": "商业专长；商业化经验",
+    "enDefinition": "Specialized knowledge and experience in selling and distributing products."
+  },
+  "bring innovative medicines to market": {
+    "phrase": "bring innovative medicines to market",
+    "zhMeaning": "将创新药物推向市场",
+    "enDefinition": "Complete development and approval so that a new medicine can be sold."
+  },
+  "marketing approval": {
+    "phrase": "marketing approval",
+    "zhMeaning": "上市许可",
+    "enDefinition": "Official permission for a medicine or product to be sold."
+  },
+  "functional cure": {
+    "phrase": "functional cure",
+    "zhMeaning": "功能性治愈",
+    "enDefinition": "A condition in which signs of disease remain undetectable after treatment ends."
+  },
+  "intellectual property": {
+    "phrase": "intellectual property",
+    "zhMeaning": "知识产权",
+    "enDefinition": "Legally protected creations, inventions and other intangible assets."
+  },
+  "clinical operations": {
+    "phrase": "clinical operations",
+    "zhMeaning": "临床运营",
+    "enDefinition": "The work involved in planning, running and managing clinical trials."
+  },
+  "all-oral combination therapy": {
+    "phrase": "all-oral combination therapy",
+    "zhMeaning": "全口服联合疗法",
+    "enDefinition": "Treatment using a combination of medicines that are all taken by mouth."
+  },
+  "five-and-a-half-year supply agreement": {
+    "phrase": "five-and-a-half-year supply agreement",
+    "zhMeaning": "五年半供应协议",
+    "enDefinition": "A supply contract lasting for five and a half years."
+  },
+  "out-licensing agreements": {
+    "phrase": "out-licensing agreements",
+    "zhMeaning": "对外授权协议",
+    "enDefinition": "Agreements that grant rights to another company."
+  },
+  "rna-targeting hepatitis b treatment": {
+    "phrase": "RNA-targeting hepatitis B treatment",
+    "zhMeaning": "靶向 RNA 的乙肝疗法",
+    "enDefinition": "A hepatitis B treatment designed to act on a specific RNA molecule."
+  },
+  "mid-stage trial": {
+    "phrase": "mid-stage trial",
+    "zhMeaning": "中期试验",
+    "enDefinition": "The middle phase of a clinical research trial."
+  },
+  "without fail": {
+    "phrase": "without fail",
+    "zhMeaning": "从不间断；必定",
+    "enDefinition": "Always, or with complete reliability."
+  },
+  "within reach": {
+    "phrase": "within reach",
+    "zhMeaning": "触手可及；近在咫尺",
+    "enDefinition": "Close enough to be achieved or obtained."
+  },
+  "intangible cultural heritage": {
+    "phrase": "intangible cultural heritage",
+    "zhMeaning": "非物质文化遗产",
+    "enDefinition": "Living cultural traditions, knowledge and practices passed between generations."
+  },
+  "cultural window": {
+    "phrase": "cultural window",
+    "zhMeaning": "文化窗口",
+    "enDefinition": "Something that offers a direct view into another culture."
+  },
+  "learning model": {
+    "phrase": "learning model",
+    "zhMeaning": "学习模式",
+    "enDefinition": "The structure and method used for teaching and learning."
+  },
+  "daily life": {
+    "phrase": "daily life",
+    "zhMeaning": "日常生活",
+    "enDefinition": "The ordinary activities and experiences of everyday living."
+  },
+  "brush-and-stroke session": {
+    "phrase": "brush-and-stroke session",
+    "zhMeaning": "运笔练习课",
+    "enDefinition": "A lesson focused on basic movements with a brush."
+  },
+  "two-week study tour": {
+    "phrase": "two-week study tour",
+    "zhMeaning": "为期两周的研学旅行",
+    "enDefinition": "An educational trip lasting two weeks."
+  },
+  "mental health": {
+    "phrase": "mental health",
+    "zhMeaning": "心理健康",
+    "enDefinition": "One's emotional well-being, especially with reference to one's outlook on life, ability to cope with stress or the absence of a mental disorder.",
+    "example": "How common are mental health issues?"
+  },
+  "share of people": {
+    "phrase": "share of people",
+    "zhMeaning": "人的比例",
+    "enDefinition": "A multi-word expression used in this article: “International health statistics often publish estimates on the share of people who have a mental health disorder at a given point in time.”",
+    "example": "International health statistics often publish estimates on the share of people who have a mental health disorder at a given point in time."
+  },
+  "bipolar disorder": {
+    "phrase": "bipolar disorder",
+    "zhMeaning": "躁郁症",
+    "enDefinition": "A mental disorder characterised by mood swings between great energy (mania or hypomania) and clinical depression.",
+    "example": "In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse."
+  },
+  "alcohol dependence and abuse": {
+    "phrase": "alcohol dependence and abuse",
+    "zhMeaning": "酒精依赖和滥用",
+    "enDefinition": "A multi-word expression used in this article: “In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse.”",
+    "example": "In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse."
+  },
+  "cumulative risk": {
+    "phrase": "cumulative risk",
+    "zhMeaning": "累积风险",
+    "enDefinition": "A multi-word expression used in this article: “As these interviews include people at very different stages in their lives, they can help build up a model of how the cumulative risk of a mental illness develops with age.”",
+    "example": "As these interviews include people at very different stages in their lives, they can help build up a model of how the cumulative risk of a mental illness develops with age."
+  },
+  "anxiety disorders": {
+    "phrase": "anxiety disorders",
+    "zhMeaning": "焦虑症",
+    "enDefinition": "plural of anxiety disorder",
+    "example": "In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse."
+  },
+  "half of people": {
+    "phrase": "half of people",
+    "zhMeaning": "一半人",
+    "enDefinition": "A multi-word expression used in this article: “The authors do provide a separate estimate, though, and conclude that around half of people can expect to develop at least one of the mental health disorders studied in this article by the time they’re 75.”",
+    "example": "The authors do provide a separate estimate, though, and conclude that around half of people can expect to develop at least one of the mental health disorders studied in this article by the time they’re 75."
+  },
+  "health issues": {
+    "phrase": "health issues",
+    "zhMeaning": "健康问题",
+    "enDefinition": "A multi-word expression used in this article: “How common are mental health issues?”",
+    "example": "How common are mental health issues?"
+  },
+  "diagnostic interviews": {
+    "phrase": "diagnostic interviews",
+    "zhMeaning": "诊断访谈",
+    "enDefinition": "A multi-word expression used in this article: “These are structured diagnostic interviews, and from there, researchers can understand the prevalence of these disorders and when they tend to begin in someone’s life.”",
+    "example": "These are structured diagnostic interviews, and from there, researchers can understand the prevalence of these disorders and when they tend to begin in someone’s life."
+  },
+  "east african orogen": {
+    "phrase": "east african orogen",
+    "zhMeaning": "东非造山带",
+    "enDefinition": "A multi-word expression used in this article: “This ancient range is known as the East African Orogen (“orogen” being a scientific word for mountain range) and its remains are found throughout East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica.”",
+    "example": "This ancient range is known as the East African Orogen (“orogen” being a scientific word for mountain range) and its remains are found throughout East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica."
+  },
+  "mountain range": {
+    "phrase": "mountain range",
+    "zhMeaning": "山脉",
+    "enDefinition": "A series of adjoining mountains, often in a line.",
+    "example": "In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history."
+  },
+  "last billion years": {
+    "phrase": "last billion years",
+    "zhMeaning": "过去十亿年",
+    "enDefinition": "A multi-word expression used in this article: “In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history.”",
+    "example": "In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history."
+  },
+  "central australia": {
+    "phrase": "central australia",
+    "zhMeaning": "澳大利亚中部",
+    "enDefinition": "A multi-word expression used in this article: “There are mountain ranges on Earth today that are much older, for example in central Australia.”",
+    "example": "There are mountain ranges on Earth today that are much older, for example in central Australia."
+  },
+  "earth history": {
+    "phrase": "earth history",
+    "zhMeaning": "地球历史",
+    "enDefinition": "A multi-word expression used in this article: “In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history.”",
+    "example": "In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history."
+  },
+  "ancient rocks": {
+    "phrase": "ancient rocks",
+    "zhMeaning": "古老的岩石",
+    "enDefinition": "A multi-word expression used in this article: “When these ancient rocks get thrust up into mountains, which then erode, strontium 87 gets dissolved by rain and rivers and washed into the oceans.”",
+    "example": "When these ancient rocks get thrust up into mountains, which then erode, strontium 87 gets dissolved by rain and rivers and washed into the oceans."
+  },
+  "geological society": {
+    "phrase": "geological society",
+    "zhMeaning": "地质学会",
+    "enDefinition": "A multi-word expression used in this article: “In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history.”",
+    "example": "In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history."
+  },
+  "tibet-like plateau": {
+    "phrase": "tibet-like plateau",
+    "zhMeaning": "类似西藏的高原",
+    "enDefinition": "A multi-word expression used in this article: “It stretched over 6,000 kilometres, bisected the Gondwana supercontinent and rose to heights just topping those of the modern Himalaya: at the centre of the mountain belt we estimate they formed a Tibet-like plateau that rose roughly seven to eight kilometres into the sky.”",
+    "example": "It stretched over 6,000 kilometres, bisected the Gondwana supercontinent and rose to heights just topping those of the modern Himalaya: at the centre of the mountain belt we estimate they formed a Tibet-like plateau that rose roughly seven to eight kilometres into the sky."
+  },
+  "ancient continents": {
+    "phrase": "ancient continents",
+    "zhMeaning": "古代大陆",
+    "enDefinition": "A multi-word expression used in this article: “The older the rock – the sort found in ancient continents – the more they accumulate small amounts of strontium 87.”",
+    "example": "The older the rock – the sort found in ancient continents – the more they accumulate small amounts of strontium 87."
+  },
+  "living brain cells": {
+    "phrase": "living brain cells",
+    "zhMeaning": "活脑细胞",
+    "enDefinition": "A multi-word expression used in this article: “Researchers at Princeton University have developed a novel computing device that integrates living brain cells with advanced electronics in a three-dimensional structure.”",
+    "example": "Researchers at Princeton University have developed a novel computing device that integrates living brain cells with advanced electronics in a three-dimensional structure."
+  },
+  "biological neural networks": {
+    "phrase": "biological neural networks",
+    "zhMeaning": "生物神经网络",
+    "enDefinition": "A multi-word expression used in this article: “By combining biological neural networks with computational techniques, the team successfully programmed the system to recognize patterns.”",
+    "example": "By combining biological neural networks with computational techniques, the team successfully programmed the system to recognize patterns."
+  },
+  "computer engineering": {
+    "phrase": "computer engineering",
+    "zhMeaning": "计算机工程",
+    "enDefinition": "A multi-word expression used in this article: “The research was jointly led by Tian-Ming Fu, assistant professor of Electrical and Computer Engineering and Omenn-Darling Bioengineering Institute; James Sturm, Stephen R.”",
+    "example": "The research was jointly led by Tian-Ming Fu, assistant professor of Electrical and Computer Engineering and Omenn-Darling Bioengineering Institute; James Sturm, Stephen R."
+  },
+  "computational tasks": {
+    "phrase": "computational tasks",
+    "zhMeaning": "计算任务",
+    "enDefinition": "A multi-word expression used in this article: “Serving as a scaffold, the mesh allowed tens of thousands of neurons to grow into an extensive three-dimensional network capable of performing computational tasks.”",
+    "example": "Serving as a scaffold, the mesh allowed tens of thousands of neurons to grow into an extensive three-dimensional network capable of performing computational tasks."
+  },
+  "neural network": {
+    "phrase": "neural network",
+    "zhMeaning": "神经网络",
+    "enDefinition": "A real or virtual computer system designed to emulate the human brain in its ability to \"learn\" to assess imprecise data. (Also called an artificial neural network when neural network is defined as including biological ones.)",
+    "example": "By combining biological neural networks with computational techniques, the team successfully programmed the system to recognize patterns."
+  },
+  "computational techniques": {
+    "phrase": "computational techniques",
+    "zhMeaning": "计算技术",
+    "enDefinition": "A multi-word expression used in this article: “By combining biological neural networks with computational techniques, the team successfully programmed the system to recognize patterns.”",
+    "example": "By combining biological neural networks with computational techniques, the team successfully programmed the system to recognize patterns."
+  },
+  "postdoctoral researcher": {
+    "phrase": "postdoctoral researcher",
+    "zhMeaning": "博士后研究员",
+    "enDefinition": "A multi-word expression used in this article: “Forrest Professor of Electrical and Computer Engineering; and Kumar Mritunjay, a postdoctoral researcher in electrical and computer engineering.”",
+    "example": "Forrest Professor of Electrical and Computer Engineering; and Kumar Mritunjay, a postdoctoral researcher in electrical and computer engineering."
+  },
+  "important applications": {
+    "phrase": "important applications",
+    "zhMeaning": "重要应用",
+    "enDefinition": "A multi-word expression used in this article: “\" Beyond inspiring more energy-efficient computing technologies, these systems could have important applications in medicine.”",
+    "example": "\" Beyond inspiring more energy-efficient computing technologies, these systems could have important applications in medicine."
+  },
+  "distinguished between": {
+    "phrase": "distinguished between",
+    "zhMeaning": "区分",
+    "enDefinition": "A multi-word expression used in this article: “The system successfully distinguished between the patterns in both experiments.”",
+    "example": "The system successfully distinguished between the patterns in both experiments."
+  }
+}

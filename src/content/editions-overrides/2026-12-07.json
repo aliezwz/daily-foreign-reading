@@ -1,0 +1,491 @@
+[
+  {
+    "date": "2026-12-07",
+    "issueLabel": "第 02 期",
+    "curatorNote": "今天从Our World in Data、The Conversation、ScienceDaily选入 3 篇文章，覆盖社会与公共议题、科技与创新等主题。",
+    "articles": [
+      {
+        "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6",
+        "source": "Our World in Data",
+        "authors": [
+          "Hannah Ritchie"
+        ],
+        "sourceUrl": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
+        "publishedAt": "2026-11-02",
+        "titleEn": "Around half of people will experience a mental health issue in their lifetime",
+        "titleZh": "大约一半的人一生中会经历心理健康问题",
+        "dekEn": "What is someone’s risk of developing depression, anxiety, or other mental health issues at some point in their life?",
+        "dekZh": "一个人在一生中的某个阶段出现抑郁、焦虑或其他心理健康问题的风险有多大？",
+        "topic": "society",
+        "topicLabel": "社会与公共议题",
+        "difficulty": "雅思 7.0 · 托福 96",
+        "wordCount": 682,
+        "readingMinutes": 25,
+        "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/0d537924-4a43-4750-5509-6f50163e3c00/public",
+        "imageAlt": "来自 Our World in Data 的编辑配图",
+        "imageCredit": "Our World in Data",
+        "paragraphs": [
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p1",
+            "en": "How common are mental health issues? International health statistics often publish estimates on the share of people who have a mental health disorder at a given point in time. For example, the Global Burden of Disease study estimates that in 2023, 5% of people in the United States had depression.",
+            "zh": "心理健康问题有多常见？国际卫生统计数据经常发布对特定时间点患有精神健康障碍的人数比例的估计。例如，全球疾病负担研究估计，到 2023 年，美国有 5% 的人患有抑郁症。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p2",
+            "en": "But people can develop a mental health issue at any stage of their life, or experience recurring episodes over their lifetime.",
+            "zh": "但人们可能在生命的任何阶段出现心理健康问题，或者在一生中反复出现心理健康问题。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p3",
+            "en": "These statistics don’t tell us anything about what share of people will ever experience a mental health problem. That’s the question I want to answer in this article.",
+            "zh": "这些统计数据并没有告诉我们有多少人会遇到心理健康问题。这就是我想在这篇文章中回答的问题。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p4",
+            "en": "To do this, I’ll use data from a 2023 study by John McGrath and colleagues, which drew on data from 29 countries to model what share of people develop mental disorders over their lives.1",
+            "zh": "为此，我将使用 John McGrath 及其同事在 2023 年进行的一项研究的数据，该研究利用来自 29 个国家的数据来模拟一生中患有精神障碍的人的比例。1"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p5",
+            "en": "This data came from World Mental Health Surveys, conducted between 2001 and 2022. In these surveys, more than 150,000 people are asked in face-to-face interviews about their history of specific mental health disorders. These are structured diagnostic interviews, and from there, researchers can understand the prevalence of these disorders and when they tend to begin in someone’s life.",
+            "zh": "这些数据来自 2001 年至 2022 年间进行的世界心理健康调查。在这些调查中，超过 150,000 人在面对面访谈中被询问了特定心理健康障碍的病史。这些是结构化的诊断访谈，从那里，研究人员可以了解这些疾病的患病率以及它们何时在某人的生活中开始。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p6",
+            "en": "As these interviews include people at very different stages in their lives, they can help build up a model of how the cumulative risk of a mental illness develops with age. For example, what share of people have experienced depression by the age of 15, 30, or 50?",
+            "zh": "由于这些访谈涵盖了处于人生不同阶段的人们，因此它们可以帮助建立一个模型，了解精神疾病的累积风险如何随着年龄的增长而发展。例如，有多少人在 15、30 或 50 岁时经历过抑郁症？"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p7",
+            "en": "For many, their first experience is young — in childhood, adolescence, or early adulthood. In a previous article, I looked at the age at which people tend to develop mental health issues for the first time.",
+            "zh": "对于许多人来说，他们的第一次经历是在年轻时——童年、青春期或成年早期。在上一篇文章中，我研究了人们首次出现心理健康问题的年龄。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p8",
+            "en": "In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse. Age is shown on the horizontal axis, and the cumulative risk on the vertical axis.",
+            "zh": "在下图中，您可以看到男性和女性在四种精神健康疾病中的累积风险曲线：抑郁症、焦虑症、双相情感障碍以及酒精依赖和滥用。横轴显示年龄，纵轴显示累积风险。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p9",
+            "en": "In the first panel, for example, you can see that by the age of 75, one in three women has experienced depression at some point in their lives. One in five men has.",
+            "zh": "例如，在第一个面板中，您可以看到到 75 岁时，三分之一的女性在一生中的某个阶段经历过抑郁症。五分之一的男性有。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p10",
+            "en": "By age 30, it’s only around half as many, which tells us that roughly half of those who will ever experience depression have their first episode before 30, and half after.",
+            "zh": "到了 30 岁时，这个数字只有一半左右，这告诉我们，大约有一半的抑郁症患者在 30 岁之前第一次发作，另一半则在 30 岁之后。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p11",
+            "en": "From this chart, you can also see clear sex differences. Depression and anxiety are more common in women than in men, but alcohol dependence and abuse are the opposite. Men and women are equally likely to experience bipolar disorder.",
+            "zh": "从这张图表中，您还可以看到明显的性别差异。抑郁和焦虑在女性中比男性更常见，但酒精依赖和滥用则相反。男性和女性患双相情感障碍的可能性相同。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p12",
+            "en": "With these cumulative risk curves, we can return to our original question: what share of people will develop a particular mental health disorder in their lifetime?",
+            "zh": "有了这些累积风险曲线，我们就可以回到最初的问题：有多少人会在一生中患上某种特定的心理健康疾病？"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p13",
+            "en": "The chart below answers this question, showing the share of men and women who will experience different mental health disorders by the age of 75.",
+            "zh": "下图回答了这个问题，显示了到 75 岁时将经历不同心理健康障碍的男性和女性的比例。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p14",
+            "en": "Anxiety disorders encapsulate a range of conditions, including generalized anxiety, phobias, panic disorder, social anxiety, and post-traumatic stress disorder (PTSD). Almost one in three women and nearly one in five men will experience at least one of these in their lifetime.",
+            "zh": "焦虑症包含一系列病症，包括广泛性焦虑症、恐惧症、恐慌症、社交焦虑症和创伤后应激障碍 (PTSD)。几乎三分之一的女性和近五分之一的男性一生中至少会经历其中一种情况。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p15",
+            "en": "Mood disorders include both depression and bipolar disorder. More than one in three women and one in four men will experience at least one of these. The sex gap here is explained by differences in rates of depression, rather than bipolar disorder.",
+            "zh": "情绪障碍包括抑郁症和双相情感障碍。超过三分之一的女性和四分之一的男性至少会经历其中一种情况。这里的性别差距是用抑郁症发病率的差异来解释的，而不是双相情感障碍。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p16",
+            "en": "Finally, we see that substance use disorders — whether that’s alcohol or other drugs — are the opposite. They’re more common among men. Alcohol or drug abuse has a much less stringent definition, so its rates are far higher than dependence on a particular substance.",
+            "zh": "最后，我们发现物质使用障碍——无论是酒精还是其他药物——是相反的。它们在男性中更常见。酒精或药物滥用的定义不太严格，因此其发生率远高于对特定物质的依赖。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p17",
+            "en": "People can often experience multiple mental health disorders in their lifetime. It’s fairly common that someone with depression also experiences anxiety, or that someone with an addiction to alcohol has a history of depression or PTSD. So, to estimate the share of people who will experience any mental health disorder in their lifetime, we can’t just add all of these shares together.",
+            "zh": "人们在一生中经常会经历多种心理健康障碍。患有抑郁症的人也会经历焦虑，或者酗酒的人有抑郁症或创伤后应激障碍（PTSD）病史，这是相当常见的。因此，要估计一生中会经历任何精神健康障碍的人的比例，我们不能只是将所有这些比例加在一起。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p18",
+            "en": "The authors do provide a separate estimate, though, and conclude that around half of people can expect to develop at least one of the mental health disorders studied in this article by the time they’re 75.2",
+            "zh": "不过，作者确实提供了单独的估计，并得出结论，大约一半的人预计在 75.2 岁时会患上至少一种本文研究的精神健康障碍"
+          }
+        ],
+        "phrases": [
+          {
+            "phrase": "mental health",
+            "zhMeaning": "心理健康",
+            "enDefinition": "One's emotional well-being, especially with reference to one's outlook on life, ability to cope with stress or the absence of a mental disorder.",
+            "example": "How common are mental health issues?"
+          },
+          {
+            "phrase": "share of people",
+            "zhMeaning": "人的比例",
+            "enDefinition": "A multi-word expression used in this article: “International health statistics often publish estimates on the share of people who have a mental health disorder at a given point in time.”",
+            "example": "International health statistics often publish estimates on the share of people who have a mental health disorder at a given point in time."
+          },
+          {
+            "phrase": "bipolar disorder",
+            "zhMeaning": "躁郁症",
+            "enDefinition": "A mental disorder characterised by mood swings between great energy (mania or hypomania) and clinical depression.",
+            "example": "In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse."
+          },
+          {
+            "phrase": "alcohol dependence and abuse",
+            "zhMeaning": "酒精依赖和滥用",
+            "enDefinition": "A multi-word expression used in this article: “In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse.”",
+            "example": "In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse."
+          },
+          {
+            "phrase": "cumulative risk",
+            "zhMeaning": "累积风险",
+            "enDefinition": "A multi-word expression used in this article: “As these interviews include people at very different stages in their lives, they can help build up a model of how the cumulative risk of a mental illness develops with age.”",
+            "example": "As these interviews include people at very different stages in their lives, they can help build up a model of how the cumulative risk of a mental illness develops with age."
+          },
+          {
+            "phrase": "anxiety disorders",
+            "zhMeaning": "焦虑症",
+            "enDefinition": "plural of anxiety disorder",
+            "example": "In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse."
+          },
+          {
+            "phrase": "half of people",
+            "zhMeaning": "一半人",
+            "enDefinition": "A multi-word expression used in this article: “The authors do provide a separate estimate, though, and conclude that around half of people can expect to develop at least one of the mental health disorders studied in this article by the time they’re 75.”",
+            "example": "The authors do provide a separate estimate, though, and conclude that around half of people can expect to develop at least one of the mental health disorders studied in this article by the time they’re 75."
+          },
+          {
+            "phrase": "health issues",
+            "zhMeaning": "健康问题",
+            "enDefinition": "A multi-word expression used in this article: “How common are mental health issues?”",
+            "example": "How common are mental health issues?"
+          },
+          {
+            "phrase": "diagnostic interviews",
+            "zhMeaning": "诊断访谈",
+            "enDefinition": "A multi-word expression used in this article: “These are structured diagnostic interviews, and from there, researchers can understand the prevalence of these disorders and when they tend to begin in someone’s life.”",
+            "example": "These are structured diagnostic interviews, and from there, researchers can understand the prevalence of these disorders and when they tend to begin in someone’s life."
+          }
+        ]
+      },
+      {
+        "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614",
+        "source": "The Conversation",
+        "authors": [
+          "Alan Collins"
+        ],
+        "sourceUrl": "https://theconversation.com/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-297510",
+        "publishedAt": "2026-12-02",
+        "titleEn": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
+        "titleZh": "科学家发现了比当今地球上任何山脉都大的古代山脉的隐藏痕迹",
+        "dekEn": "The mountain range may be a major reason why we are here on Earth.",
+        "dekZh": "山脉可能是我们来到地球的一个主要原因。",
+        "topic": "technology",
+        "topicLabel": "科技与创新",
+        "difficulty": "雅思 6.5 · 托福 85",
+        "wordCount": 572,
+        "readingMinutes": 21,
+        "image": "https://images.theconversation.com/files/774941/original/file-20261130-62-rehpkm.jpg?ixlib=rb-4.1.1&rect=0%2C164%2C4368%2C2184&q=45&auto=format&w=1356&h=668&fit=crop",
+        "imageAlt": "来自 The Conversation 的编辑配图",
+        "imageCredit": "The Conversation",
+        "paragraphs": [
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p1",
+            "en": "Row-on-row of white mountains as far as the eastern horizon, and only cut off by the airplane wing. This is the view you see when you fly over the tallest peaks of the Himalayan chain near northern Pakistan.",
+            "zh": "白色山脉鳞次栉比，一直延伸到东方地平线，只被机翼隔断。这是当您飞越巴基斯坦北部附近喜马拉雅山脉的最高峰时看到的景色。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p2",
+            "en": "It’s the highest part of Earth today. But it wasn’t always so.",
+            "zh": "这是当今地球最高的部分。但情况并非总是如此。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p3",
+            "en": "In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history.",
+            "zh": "在地质学会发表的一篇新论文中，我和同事们报告了过去十亿年——而且很可能是地球历史上——最长、最宽和最高的山脉。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p4",
+            "en": "This ancient range is known as the East African Orogen (“orogen” being a scientific word for mountain range) and its remains are found throughout East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica.",
+            "zh": "这个古老的山脉被称为东非造山带（“造山带”是山脉的科学术语），其遗迹遍布东非、阿拉伯、土耳其、马达加斯加、斯里兰卡、印度南部和东南极洲。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p5",
+            "en": "This mountain range may also be a major reason why we are here on Earth.",
+            "zh": "这座山脉也可能是我们来到地球的一个主要原因。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p6",
+            "en": "In geological terms, the Himalaya are quite young. They began to form between roughly 40–50 million years ago, when the Indian and Eurasian plates collided.",
+            "zh": "从地质角度来看，喜马拉雅山相当年轻。它们开始形成于大约 40 至 5000 万年前，当时印度板块和欧亚板块碰撞。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p7",
+            "en": "There are mountain ranges on Earth today that are much older, for example in central Australia. But a growing view, led by research from scientists at the Australian National University, is allowing us to see that true Himalayan-scale mountains are rare in Earth’s history.",
+            "zh": "今天地球上的山脉要古老得多，例如澳大利亚中部。但在澳大利亚国立大学科学家的研究带领下，越来越多的观点让我们看到，真正的喜马拉雅规模的山脉在地球历史上是罕见的。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p8",
+            "en": "The mountains of central Australia would have been similar in scale to the European Alps, or the Rockies in North America – impressive, but no record holders.",
+            "zh": "澳大利亚中部山脉的规模与欧洲阿尔卑斯山或北美落基山脉相似——令人印象深刻，但没有记录保持者。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p9",
+            "en": "The East African Orogen, on the other hand, was a record holder. It stretched over 6,000 kilometres, bisected the Gondwana supercontinent and rose to heights just topping those of the modern Himalaya: at the centre of the mountain belt we estimate they formed a Tibet-like plateau that rose roughly seven to eight kilometres into the sky.",
+            "zh": "另一方面，东非造山带是纪录保持者。它绵延 6,000 多公里，将冈瓦纳超大陆一分为二，其高度刚刚超过现代喜马拉雅山：我们估计，在山脉中心，它们形成了一个类似西藏的高原，高约七到八公里。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p10",
+            "en": "Erosion is one of the key geological processes on our planet’s surface. It removes rocks from one place – such as the tops of mountains – and transports them elsewhere. It also dissolves elements and adds them to the oceans.",
+            "zh": "侵蚀是地球表面的关键地质过程之一。它将岩石从一处（例如山顶）移走，然后将其运送到其他地方。它还溶解元素并将其添加到海洋中。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p11",
+            "en": "When mountains erode, they leave a record in the chemistry of sedimentary rocks that form in oceans.",
+            "zh": "当山脉受到侵蚀时，它们会在海洋中形成的沉积岩的化学成分中留下记录。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p12",
+            "en": "One of the ways we can tell the age of such rocks is by looking for an isotope (a variant) of rubidium, a reasonably common element found together with potassium in your teeth, in soils, and in many rocks.",
+            "zh": "我们判断此类岩石年龄的方法之一是寻找铷的同位素（一种变体），铷是一种相当常见的元素，与钾一起存在于牙齿、土壤和许多岩石中。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p13",
+            "en": "Over inordinately long timelines of billions of years, this version of rubidium radioactively turns into an isotope of a different element, called strontium 87. The older the rock – the sort found in ancient continents – the more they accumulate small amounts of strontium 87.",
+            "zh": "经过数十亿年的漫长时间线，这种铷会放射性地转变为另一种元素的同位素，称为锶 87。岩石越古老（在古代大陆中发现的那种岩石），它们积累的少量锶 87 就越多。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p14",
+            "en": "When these ancient rocks get thrust up into mountains, which then erode, strontium 87 gets dissolved by rain and rivers and washed into the oceans. This subtly changes the chemistry of the oceans, leaving a “fingerprint” of these ancient mountains.",
+            "zh": "当这些古老的岩石被推入山脉并受到侵蚀时，锶 87 会被雨水和河流溶解并冲入海洋。这巧妙地改变了海洋的化学成分，留下了这些古老山脉的“指纹”。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p15",
+            "en": "Even better for geologists, limestones which form in the oceans, include some strontium when they crystallise, preserving the chemistry of the ancient ocean in the chemistry of the rocks.",
+            "zh": "对于地质学家来说，更好的是，海洋中形成的石灰岩在结晶时含有一些锶，从而在岩石的化学成分中保留了古代海洋的化学成分。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p16",
+            "en": "Modern oceans are rich in strontium 87 that’s coming from ancient rocks exposed in the Himalaya.",
+            "zh": "现代海洋富含锶 87，它来自喜马拉雅山裸露的古代岩石。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p17",
+            "en": "The only other time over the last billion years where a similar rise of strontium 87 occurs is during the time of the East African Orogen.",
+            "zh": "过去十亿年来唯一一次发生类似的锶 87 上升的时间是在东非造山带时期。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p18",
+            "en": "By working with colleagues in India, Madagascar, East Africa, Sri Lanka and Arabia, we collected rocks from these places and used the chemistry of the minerals within them to work out how much rock they had been buried under when they were part of the East African Orogen.",
+            "zh": "通过与印度、马达加斯加、东非、斯里兰卡和阿拉伯的同事合作，我们从这些地方收集了岩石，并利用其中矿物的化学成分来计算出当它们是东非造山带的一部分时，它们被埋在了多少岩石下。"
+          }
+        ],
+        "phrases": [
+          {
+            "phrase": "east african orogen",
+            "zhMeaning": "东非造山带",
+            "enDefinition": "A multi-word expression used in this article: “This ancient range is known as the East African Orogen (“orogen” being a scientific word for mountain range) and its remains are found throughout East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica.”",
+            "example": "This ancient range is known as the East African Orogen (“orogen” being a scientific word for mountain range) and its remains are found throughout East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica."
+          },
+          {
+            "phrase": "mountain range",
+            "zhMeaning": "山脉",
+            "enDefinition": "A series of adjoining mountains, often in a line.",
+            "example": "In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history."
+          },
+          {
+            "phrase": "last billion years",
+            "zhMeaning": "过去十亿年",
+            "enDefinition": "A multi-word expression used in this article: “In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history.”",
+            "example": "In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history."
+          },
+          {
+            "phrase": "central australia",
+            "zhMeaning": "澳大利亚中部",
+            "enDefinition": "A multi-word expression used in this article: “There are mountain ranges on Earth today that are much older, for example in central Australia.”",
+            "example": "There are mountain ranges on Earth today that are much older, for example in central Australia."
+          },
+          {
+            "phrase": "earth history",
+            "zhMeaning": "地球历史",
+            "enDefinition": "A multi-word expression used in this article: “In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history.”",
+            "example": "In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history."
+          },
+          {
+            "phrase": "ancient rocks",
+            "zhMeaning": "古老的岩石",
+            "enDefinition": "A multi-word expression used in this article: “When these ancient rocks get thrust up into mountains, which then erode, strontium 87 gets dissolved by rain and rivers and washed into the oceans.”",
+            "example": "When these ancient rocks get thrust up into mountains, which then erode, strontium 87 gets dissolved by rain and rivers and washed into the oceans."
+          },
+          {
+            "phrase": "geological society",
+            "zhMeaning": "地质学会",
+            "enDefinition": "A multi-word expression used in this article: “In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history.”",
+            "example": "In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history."
+          },
+          {
+            "phrase": "tibet-like plateau",
+            "zhMeaning": "类似西藏的高原",
+            "enDefinition": "A multi-word expression used in this article: “It stretched over 6,000 kilometres, bisected the Gondwana supercontinent and rose to heights just topping those of the modern Himalaya: at the centre of the mountain belt we estimate they formed a Tibet-like plateau that rose roughly seven to eight kilometres into the sky.”",
+            "example": "It stretched over 6,000 kilometres, bisected the Gondwana supercontinent and rose to heights just topping those of the modern Himalaya: at the centre of the mountain belt we estimate they formed a Tibet-like plateau that rose roughly seven to eight kilometres into the sky."
+          },
+          {
+            "phrase": "ancient continents",
+            "zhMeaning": "古代大陆",
+            "enDefinition": "A multi-word expression used in this article: “The older the rock – the sort found in ancient continents – the more they accumulate small amounts of strontium 87.”",
+            "example": "The older the rock – the sort found in ancient continents – the more they accumulate small amounts of strontium 87."
+          }
+        ]
+      },
+      {
+        "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9",
+        "source": "ScienceDaily",
+        "authors": [
+          "ScienceDaily"
+        ],
+        "sourceUrl": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+        "publishedAt": "2026-12-01",
+        "titleEn": "Princeton scientists build a computer with living brain cells that could transform AI",
+        "titleZh": "普林斯顿大学的科学家建造了一台带有活脑细胞的计算机，可以改变人工智能",
+        "dekEn": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device.",
+        "dekZh": "普林斯顿大学的科学家将数以万计的活脑细胞与微型电子设备融合在一起，创造出一种新型生物计算设备。",
+        "topic": "technology",
+        "topicLabel": "科技与创新",
+        "difficulty": "雅思 6.5 · 托福 85",
+        "wordCount": 458,
+        "readingMinutes": 17,
+        "image": "https://www.sciencedaily.com/images/1920/glowing-neuron-cell-digital-circuits-ai-computer.webp",
+        "imageAlt": "来自 ScienceDaily 的编辑配图",
+        "imageCredit": "ScienceDaily",
+        "paragraphs": [
+          {
+            "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9-p1",
+            "en": "Researchers at Princeton University have developed a novel computing device that integrates living brain cells with advanced electronics in a three-dimensional structure. By combining biological neural networks with computational techniques, the team successfully programmed the system to recognize patterns.",
+            "zh": "普林斯顿大学的研究人员开发了一种新颖的计算设备，将活体脑细胞与先进的电子设备集成在三维结构中。通过将生物神经网络与计算技术相结合，该团队成功地对系统进行了编程以识别模式。"
+          },
+          {
+            "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9-p2",
+            "en": "Previous efforts to harness brain cells for computing have typically involved growing neurons in flat, two-dimensional cultures in Petri dishes or forming three-dimensional clusters of cells that researchers stimulate and monitor externally. The Princeton team took a fundamentally different approach by embedding electronics directly within the living neural network.",
+            "zh": "以前利用脑细胞进行计算的努力通常涉及在培养皿中的平面二维培养物中生长神经元，或形成研究人员在外部刺激和监测的三维细胞簇。普林斯顿大学团队采取了一种根本不同的方法，将电子设备直接嵌入到活的神经网络中。"
+          },
+          {
+            "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9-p3",
+            "en": "Using sophisticated manufacturing methods, the researchers constructed a 3D mesh consisting of microscopic metal wires and electrodes supported by an exceptionally thin epoxy coating. The coating provides enough flexibility for the electronic structure to interact with the delicate neurons growing around it. Serving as a scaffold, the mesh allowed tens of thousands of neurons to grow into an extensive three-dimensional network capable of performing computational tasks.",
+            "zh": "研究人员使用复杂的制造方法构建了一个 3D 网格，该网格由微观金属线和电极组成，并由极薄的环氧树脂涂层支撑。该涂层为电子结构提供了足够的灵活性，使其能够与周围生长的精致神经元相互作用。作为支架，网格允许数以万计的神经元成长为一个能够执行计算任务的广泛的三维网络。"
+          },
+          {
+            "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9-p4",
+            "en": "The findings were published in the journal Nature Electronics.",
+            "zh": "研究结果发表在《自然电子》杂志上。"
+          },
+          {
+            "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9-p5",
+            "en": "Teaching Living Brain Cells To Recognize Patterns",
+            "zh": "教导活脑细胞识别模式"
+          },
+          {
+            "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9-p6",
+            "en": "By integrating electronics throughout the neural network, the researchers were able to monitor and stimulate electrical activity with considerably greater precision than previous methods allowed.",
+            "zh": "通过将电子设备集成到整个神经网络中，研究人员能够以比以前的方法更高的精度来监测和刺激电活动。"
+          },
+          {
+            "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9-p7",
+            "en": "The team observed how the network developed over more than six months, exploring techniques for strengthening and weakening connections between specific neurons. Eventually, the researchers trained an algorithm to identify different patterns of electrical pulses.",
+            "zh": "研究小组在六个多月的时间里观察了网络的发展情况，探索加强和削弱特定神经元之间连接的技术。最终，研究人员训练了一种算法来识别不同的电脉冲模式。"
+          },
+          {
+            "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9-p8",
+            "en": "During one experiment, the system was presented with pairs of distinct patterns that differed in their spatial arrangement. A separate experiment tested its ability to identify patterns that varied in timing. The system successfully distinguished between the patterns in both experiments. The researchers hope to expand the technology so that it can eventually perform increasingly sophisticated computational tasks.",
+            "zh": "在一项实验中，系统呈现出一对空间排列不同的不同图案。一项单独的实验测试了它识别随时间变化的模式的能力。该系统成功区分了两个实验中的模式。研究人员希望扩展该技术，使其最终能够执行日益复杂的计算任务。"
+          },
+          {
+            "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9-p9",
+            "en": "The research was jointly led by Tian-Ming Fu, assistant professor of Electrical and Computer Engineering and Omenn-Darling Bioengineering Institute; James Sturm, Stephen R. Forrest Professor of Electrical and Computer Engineering; and Kumar Mritunjay, a postdoctoral researcher in electrical and computer engineering.",
+            "zh": "该研究由电气与计算机工程助理教授付天明和 Omenn-Darling 生物工程研究所共同领导； James Sturm，Stephen R. Forrest 电气与计算机工程教授； Kumar Mritunjay 是电气和计算机工程博士后研究员。"
+          },
+          {
+            "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9-p10",
+            "en": "Could Living Neurons Help Solve AI's Energy Problem?",
+            "zh": "活神经元能帮助解决人工智能的能源问题吗？"
+          },
+          {
+            "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9-p11",
+            "en": "Although the device was originally designed to investigate fundamental questions in neuroscience, the researchers recognized that it could also offer valuable insights into one of the greatest challenges facing modern artificial intelligence: its enormous energy demands.",
+            "zh": "尽管该设备最初是为了研究神经科学的基本问题而设计的，但研究人员认识到，它还可以为现代人工智能面临的最大挑战之一：其巨大的能源需求提供有价值的见解。"
+          },
+          {
+            "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9-p12",
+            "en": "\"The real bottleneck for AI in the near future is energy,\" said Fu. \"Our brain consumes only a tiny fraction -- about one millionth -- of the power consumed by today's AI systems to perform similar tasks.\"",
+            "zh": "“在不久的将来，人工智能的真正瓶颈是能源，”傅说。 “我们的大脑只消耗当今人工智能系统执行类似任务所消耗能量的一小部分——大约百万分之一。”"
+          },
+          {
+            "id": "science-daily-princeton-scientists-build-a-computer-with-bf105b9-p13",
+            "en": "Beyond inspiring more energy-efficient computing technologies, these systems could have important applications in medicine. Mritunjay, the study's first author, explained that such systems, known as 3D biological neural networks, \"not only help uncover the computing secrets of the brain but can also assist in understanding and possibly treating neurological diseases.\"",
+            "zh": "除了激发更节能的计算技术之外，这些系统还可以在医学领域有重要的应用。该研究的第一作者 Mritunjay 解释说，这种被称为 3D 生物神经网络的系统“不仅有助于揭示大脑的计算秘密，还可以帮助理解和可能治疗神经系统疾病。”"
+          }
+        ],
+        "phrases": [
+          {
+            "phrase": "living brain cells",
+            "zhMeaning": "活脑细胞",
+            "enDefinition": "A multi-word expression used in this article: “Researchers at Princeton University have developed a novel computing device that integrates living brain cells with advanced electronics in a three-dimensional structure.”",
+            "example": "Researchers at Princeton University have developed a novel computing device that integrates living brain cells with advanced electronics in a three-dimensional structure."
+          },
+          {
+            "phrase": "biological neural networks",
+            "zhMeaning": "生物神经网络",
+            "enDefinition": "A multi-word expression used in this article: “By combining biological neural networks with computational techniques, the team successfully programmed the system to recognize patterns.”",
+            "example": "By combining biological neural networks with computational techniques, the team successfully programmed the system to recognize patterns."
+          },
+          {
+            "phrase": "computer engineering",
+            "zhMeaning": "计算机工程",
+            "enDefinition": "A multi-word expression used in this article: “The research was jointly led by Tian-Ming Fu, assistant professor of Electrical and Computer Engineering and Omenn-Darling Bioengineering Institute; James Sturm, Stephen R.”",
+            "example": "The research was jointly led by Tian-Ming Fu, assistant professor of Electrical and Computer Engineering and Omenn-Darling Bioengineering Institute; James Sturm, Stephen R."
+          },
+          {
+            "phrase": "computational tasks",
+            "zhMeaning": "计算任务",
+            "enDefinition": "A multi-word expression used in this article: “Serving as a scaffold, the mesh allowed tens of thousands of neurons to grow into an extensive three-dimensional network capable of performing computational tasks.”",
+            "example": "Serving as a scaffold, the mesh allowed tens of thousands of neurons to grow into an extensive three-dimensional network capable of performing computational tasks."
+          },
+          {
+            "phrase": "neural network",
+            "zhMeaning": "神经网络",
+            "enDefinition": "A real or virtual computer system designed to emulate the human brain in its ability to \"learn\" to assess imprecise data. (Also called an artificial neural network when neural network is defined as including biological ones.)",
+            "example": "By combining biological neural networks with computational techniques, the team successfully programmed the system to recognize patterns."
+          },
+          {
+            "phrase": "computational techniques",
+            "zhMeaning": "计算技术",
+            "enDefinition": "A multi-word expression used in this article: “By combining biological neural networks with computational techniques, the team successfully programmed the system to recognize patterns.”",
+            "example": "By combining biological neural networks with computational techniques, the team successfully programmed the system to recognize patterns."
+          },
+          {
+            "phrase": "postdoctoral researcher",
+            "zhMeaning": "博士后研究员",
+            "enDefinition": "A multi-word expression used in this article: “Forrest Professor of Electrical and Computer Engineering; and Kumar Mritunjay, a postdoctoral researcher in electrical and computer engineering.”",
+            "example": "Forrest Professor of Electrical and Computer Engineering; and Kumar Mritunjay, a postdoctoral researcher in electrical and computer engineering."
+          },
+          {
+            "phrase": "important applications",
+            "zhMeaning": "重要应用",
+            "enDefinition": "A multi-word expression used in this article: “\" Beyond inspiring more energy-efficient computing technologies, these systems could have important applications in medicine.”",
+            "example": "\" Beyond inspiring more energy-efficient computing technologies, these systems could have important applications in medicine."
+          },
+          {
+            "phrase": "distinguished between",
+            "zhMeaning": "区分",
+            "enDefinition": "A multi-word expression used in this article: “The system successfully distinguished between the patterns in both experiments.”",
+            "example": "The system successfully distinguished between the patterns in both experiments."
+          }
+        ]
+      }
+    ]
+  }
+]

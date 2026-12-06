@@ -1,0 +1,516 @@
+[
+  {
+    "date": "2026-12-07",
+    "issueLabel": "第 02 期",
+    "curatorNote": "今天从联合国新闻、Our World in Data、The Conversation选入 3 篇文章，覆盖文化与生活、科技与创新等主题。",
+    "articles": [
+      {
+        "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025",
+        "source": "UN News",
+        "authors": [
+          "UN News"
+        ],
+        "sourceUrl": "https://news.un.org/feed/view/en/story/2026/12/1168932",
+        "publishedAt": "2026-12-04",
+        "titleEn": "Somalia: Suspected cholera cases surge as El Niño floods deepen health crisis",
+        "titleZh": "索马里：厄尔尼诺洪水加剧健康危机，霍乱疑似病例激增",
+        "dekEn": "Cases of acute watery diarrhoea and suspected cholera have surged by more than 60 per cent in three weeks in Somalia, the World Health Organization (WHO) warned on Friday.",
+        "dekZh": "世界卫生组织 (WHO) 周五警告说，索马里的急性水样腹泻和疑似霍乱病例在三周内激增了 60% 以上。",
+        "topic": "culture",
+        "topicLabel": "文化与生活",
+        "difficulty": "雅思 6.5 · 托福 85",
+        "wordCount": 371,
+        "readingMinutes": 14,
+        "image": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/2026/10/23-10-2026-IOM-Somalia-flooding-05.jpg/image770x420cropped.jpg",
+        "imageAlt": "来自 联合国新闻 的编辑配图",
+        "imageCredit": "UN News",
+        "paragraphs": [
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p1",
+            "en": "Flooding driven by the strongest El Niño on record is increasing the risk of disease in a country already grappling with conflict, widespread hunger and a shrinking health system.",
+            "zh": "有记录以来最强烈的厄尔尼诺现象引发的洪水正在增加这个已经在应对冲突、普遍饥饿和卫生系统萎缩的国家的疾病风险。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p2",
+            "en": "Somalia recorded 2,514 cases last week alone – the highest weekly number this year – with a surge in infections in Galkayo city. In the southern city of Baidoa, nine people died in a single week.",
+            "zh": "仅上周，索马里就记录了 2,514 例病例，这是今年单周最高的数字，其中加尔卡约市的感染病例激增。在南部城市拜多阿，一周内就有九人死亡。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p3",
+            "en": "Speaking to journalists in Geneva, Dr. Humphrey Karamagi, WHO representative in Somalia, stressed that these deaths were preventable.",
+            "zh": "世卫组织驻索马里代表汉弗莱·卡拉马吉博士在日内瓦接受记者采访时强调，这些死亡是可以预防的。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p4",
+            "en": "“When people receive treatment, they survive,” he said.",
+            "zh": "“当人们接受治疗时，他们就能生存，”他说。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p5",
+            "en": "Of more than 42,000 suspected cases of acute watery diarrhoea reported this year, fewer than 60 people have died.",
+            "zh": "今年报告的 42,000 多例急性水样腹泻疑似病例中，死亡人数不到 60 人。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p6",
+            "en": "Flash floods have displaced more than 15,000 people since early October, with stagnant water raising the risk of cholera and other diseases.",
+            "zh": "自10月初以来，山洪爆发已导致超过15,000人流离失所，积水增加了霍乱和其他疾病的风险。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p7",
+            "en": "While southern Somalia is experiencing flooding, northern regions continue to suffer from drought.",
+            "zh": "索马里南部正在经历洪水，而北部地区则继续遭受干旱。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p8",
+            "en": "Dr. Karamagi said these contrasting weather extremes were driving malnutrition in different ways. In the south, displacement was preventing people from accessing food while in the north, prolonged drought was taking its toll.",
+            "zh": "卡拉马吉博士说，这些截然不同的极端天气以不同的方式导致营养不良。在南部，流离失所导致人们无法获得食物，而在北部，长期干旱也造成了损失。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p9",
+            "en": "Some 5.4 million people are projected to face crisis levels of hunger or worse between October and December, while 1.9 million children under five will need treatment for acute malnutrition by mid-2027.",
+            "zh": "预计 10 月至 12 月期间，约有 540 万人将面临饥饿危机或更严重的情况，而到 2027 年中期，将有 190 万五岁以下儿童因急性营养不良而需要治疗。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p10",
+            "en": "Other disease outbreaks are also gathering pace, according to WHO:",
+            "zh": "据世界卫生组织称，其他疾病的爆发也在加速："
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p11",
+            "en": "“And all this is happening as health services shrink, as funding is reducing,” Dr. Karamagi said.",
+            "zh": "卡拉马吉博士说：“这一切都是随着卫生服务的萎缩、资金的减少而发生的。”"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p12",
+            "en": "Only one third of Somalia’s 1,455 registered health facilities are estimated to be fully functional.",
+            "zh": "据估计，索马里 1,455 个注册医疗机构中只有三分之一能够充分发挥作用。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p13",
+            "en": "Government reports suggest that up to 400 facilities have stopped operating since 2025 as a direct result of reduced donor support.",
+            "zh": "政府报告显示，自 2025 年以来，由于捐助方支持减少，已有多达 400 个设施停止运营。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p14",
+            "en": "Despite the funding cuts, health partners had reached around 2.1 million people across 90 districts by September.",
+            "zh": "尽管资金被削减，截至 9 月份，卫生合作伙伴已覆盖了 90 个地区的约 210 万人。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p15",
+            "en": "Over the past week, WHO-supported clinics and mobile teams provided more than 7,000 consultations, antenatal care for nearly 1,000 pregnant women and malnutrition screening for more than 3,000 children.",
+            "zh": "过去一周，世卫组织支持的诊所和流动小组为近1000名孕妇提供了7000多次咨询和产前护理，并为3000多名儿童提供了营养不良筛查。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p16",
+            "en": "Of those screened, 442 were found to have severe acute malnutrition.",
+            "zh": "在接受筛查的人中，有 442 人被发现患有严重急性营养不良。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p17",
+            "en": "“We’re barely scratching the surface,” Dr. Karamagi told reporters, explaining that the scale of malnutrition was believed to be far greater than health workers were currently able to identify.",
+            "zh": "卡拉马吉博士告诉记者：“我们仅仅触及了表面。”他解释说，据信营养不良的规模远远超出卫生工作者目前所能确定的范围。"
+          },
+          {
+            "id": "un-news-somalia-suspected-cholera-cases-surge-as-45f9025-p18",
+            "en": "WHO is also working with the Ministry of Health to contain disease outbreaks while remaining on heightened alert for the possible introduction of the Ebola virus into the country.",
+            "zh": "世卫组织还与卫生部合作控制疾病暴发，同时对埃博拉病毒可能传入该国保持高度警惕。"
+          }
+        ],
+        "phrases": [
+          {
+            "phrase": "somalia’s 1 455 registered health facilities",
+            "zhMeaning": "索马里有 1 455 个注册医疗机构",
+            "enDefinition": "A multi-word expression used in this article: “Only one third of Somalia’s 1,455 registered health facilities are estimated to be fully functional.”",
+            "example": "Only one third of Somalia’s 1,455 registered health facilities are estimated to be fully functional."
+          },
+          {
+            "phrase": "1 000 pregnant women and malnutrition",
+            "zhMeaning": "1 000 名孕妇和营养不良",
+            "enDefinition": "A multi-word expression used in this article: “Over the past week, WHO-supported clinics and mobile teams provided more than 7,000 consultations, antenatal care for nearly 1,000 pregnant women and malnutrition screening for more than 3,000 children.”",
+            "example": "Over the past week, WHO-supported clinics and mobile teams provided more than 7,000 consultations, antenatal care for nearly 1,000 pregnant women and malnutrition screening for more than 3,000 children."
+          },
+          {
+            "phrase": "9 million children under five",
+            "zhMeaning": "900万五岁以下儿童",
+            "enDefinition": "A multi-word expression used in this article: “9 million children under five will need treatment for acute malnutrition by mid-2027.”",
+            "example": "9 million children under five will need treatment for acute malnutrition by mid-2027."
+          },
+          {
+            "phrase": "crisis levels of hunger",
+            "zhMeaning": "饥饿危机程度",
+            "enDefinition": "A multi-word expression used in this article: “4 million people are projected to face crisis levels of hunger or worse between October and December, while 1.”",
+            "example": "4 million people are projected to face crisis levels of hunger or worse between October and December, while 1."
+          },
+          {
+            "phrase": "contrasting weather extremes",
+            "zhMeaning": "对比极端天气",
+            "enDefinition": "A multi-word expression used in this article: “Karamagi said these contrasting weather extremes were driving malnutrition in different ways.”",
+            "example": "Karamagi said these contrasting weather extremes were driving malnutrition in different ways."
+          },
+          {
+            "phrase": "severe acute malnutrition",
+            "zhMeaning": "严重急性营养不良",
+            "enDefinition": "A multi-word expression used in this article: “Of those screened, 442 were found to have severe acute malnutrition.”",
+            "example": "Of those screened, 442 were found to have severe acute malnutrition."
+          },
+          {
+            "phrase": "acute watery diarrhoea",
+            "zhMeaning": "急性水样腹泻",
+            "enDefinition": "A multi-word expression used in this article: “Of more than 42,000 suspected cases of acute watery diarrhoea reported this year, fewer than 60 people have died.”",
+            "example": "Of more than 42,000 suspected cases of acute watery diarrhoea reported this year, fewer than 60 people have died."
+          },
+          {
+            "phrase": "highest weekly number",
+            "zhMeaning": "每周最高数量",
+            "enDefinition": "A multi-word expression used in this article: “Somalia recorded 2,514 cases last week alone – the highest weekly number this year – with a surge in infections in Galkayo city.”",
+            "example": "Somalia recorded 2,514 cases last week alone – the highest weekly number this year – with a surge in infections in Galkayo city."
+          },
+          {
+            "phrase": "reduced donor support",
+            "zhMeaning": "捐助者支持减少",
+            "enDefinition": "A multi-word expression used in this article: “Government reports suggest that up to 400 facilities have stopped operating since 2025 as a direct result of reduced donor support.”",
+            "example": "Government reports suggest that up to 400 facilities have stopped operating since 2025 as a direct result of reduced donor support."
+          }
+        ]
+      },
+      {
+        "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6",
+        "source": "Our World in Data",
+        "authors": [
+          "Hannah Ritchie"
+        ],
+        "sourceUrl": "https://ourworldindata.org/around-half-of-people-will-experience-a-mental-health-issue-in-their-lifetime",
+        "publishedAt": "2026-11-02",
+        "titleEn": "Around half of people will experience a mental health issue in their lifetime",
+        "titleZh": "大约一半的人一生中会经历心理健康问题",
+        "dekEn": "What is someone’s risk of developing depression, anxiety, or other mental health issues at some point in their life?",
+        "dekZh": "一个人在一生中的某个阶段出现抑郁、焦虑或其他心理健康问题的风险有多大？",
+        "topic": "culture",
+        "topicLabel": "文化与生活",
+        "difficulty": "雅思 7.0 · 托福 96",
+        "wordCount": 682,
+        "readingMinutes": 25,
+        "image": "https://ourworldindata.org/cdn-cgi/imagedelivery/qLq-8BTgXU8yG0N6HnOy8g/0d537924-4a43-4750-5509-6f50163e3c00/public",
+        "imageAlt": "来自 Our World in Data 的编辑配图",
+        "imageCredit": "Our World in Data",
+        "paragraphs": [
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p1",
+            "en": "How common are mental health issues? International health statistics often publish estimates on the share of people who have a mental health disorder at a given point in time. For example, the Global Burden of Disease study estimates that in 2023, 5% of people in the United States had depression.",
+            "zh": "心理健康问题有多常见？国际卫生统计数据经常发布对特定时间点患有精神健康障碍的人数比例的估计。例如，全球疾病负担研究估计，到 2023 年，美国有 5% 的人患有抑郁症。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p2",
+            "en": "But people can develop a mental health issue at any stage of their life, or experience recurring episodes over their lifetime.",
+            "zh": "但人们可能在生命的任何阶段出现心理健康问题，或者在一生中反复出现心理健康问题。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p3",
+            "en": "These statistics don’t tell us anything about what share of people will ever experience a mental health problem. That’s the question I want to answer in this article.",
+            "zh": "这些统计数据并没有告诉我们有多少人会遇到心理健康问题。这就是我想在这篇文章中回答的问题。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p4",
+            "en": "To do this, I’ll use data from a 2023 study by John McGrath and colleagues, which drew on data from 29 countries to model what share of people develop mental disorders over their lives.1",
+            "zh": "为此，我将使用 John McGrath 及其同事在 2023 年进行的一项研究的数据，该研究利用来自 29 个国家的数据来模拟一生中患有精神障碍的人的比例。1"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p5",
+            "en": "This data came from World Mental Health Surveys, conducted between 2001 and 2022. In these surveys, more than 150,000 people are asked in face-to-face interviews about their history of specific mental health disorders. These are structured diagnostic interviews, and from there, researchers can understand the prevalence of these disorders and when they tend to begin in someone’s life.",
+            "zh": "这些数据来自 2001 年至 2022 年间进行的世界心理健康调查。在这些调查中，超过 150,000 人在面对面访谈中被询问了特定心理健康障碍的病史。这些是结构化的诊断访谈，从那里，研究人员可以了解这些疾病的患病率以及它们何时在某人的生活中开始。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p6",
+            "en": "As these interviews include people at very different stages in their lives, they can help build up a model of how the cumulative risk of a mental illness develops with age. For example, what share of people have experienced depression by the age of 15, 30, or 50?",
+            "zh": "由于这些访谈涵盖了处于人生不同阶段的人们，因此它们可以帮助建立一个模型，了解精神疾病的累积风险如何随着年龄的增长而发展。例如，有多少人在 15、30 或 50 岁时经历过抑郁症？"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p7",
+            "en": "For many, their first experience is young — in childhood, adolescence, or early adulthood. In a previous article, I looked at the age at which people tend to develop mental health issues for the first time.",
+            "zh": "对于许多人来说，他们的第一次经历是在年轻时——童年、青春期或成年早期。在上一篇文章中，我研究了人们首次出现心理健康问题的年龄。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p8",
+            "en": "In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse. Age is shown on the horizontal axis, and the cumulative risk on the vertical axis.",
+            "zh": "在下图中，您可以看到男性和女性在四种精神健康疾病中的累积风险曲线：抑郁症、焦虑症、双相情感障碍以及酒精依赖和滥用。横轴显示年龄，纵轴显示累积风险。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p9",
+            "en": "In the first panel, for example, you can see that by the age of 75, one in three women has experienced depression at some point in their lives. One in five men has.",
+            "zh": "例如，在第一个面板中，您可以看到到 75 岁时，三分之一的女性在一生中的某个阶段经历过抑郁症。五分之一的男性有。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p10",
+            "en": "By age 30, it’s only around half as many, which tells us that roughly half of those who will ever experience depression have their first episode before 30, and half after.",
+            "zh": "到了 30 岁时，这个数字只有一半左右，这告诉我们，大约有一半的抑郁症患者在 30 岁之前第一次发作，另一半则在 30 岁之后。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p11",
+            "en": "From this chart, you can also see clear sex differences. Depression and anxiety are more common in women than in men, but alcohol dependence and abuse are the opposite. Men and women are equally likely to experience bipolar disorder.",
+            "zh": "从这张图表中，您还可以看到明显的性别差异。抑郁和焦虑在女性中比男性更常见，但酒精依赖和滥用则相反。男性和女性患双相情感障碍的可能性相同。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p12",
+            "en": "With these cumulative risk curves, we can return to our original question: what share of people will develop a particular mental health disorder in their lifetime?",
+            "zh": "有了这些累积风险曲线，我们就可以回到最初的问题：有多少人会在一生中患上某种特定的心理健康疾病？"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p13",
+            "en": "The chart below answers this question, showing the share of men and women who will experience different mental health disorders by the age of 75.",
+            "zh": "下图回答了这个问题，显示了到 75 岁时将经历不同心理健康障碍的男性和女性的比例。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p14",
+            "en": "Anxiety disorders encapsulate a range of conditions, including generalized anxiety, phobias, panic disorder, social anxiety, and post-traumatic stress disorder (PTSD). Almost one in three women and nearly one in five men will experience at least one of these in their lifetime.",
+            "zh": "焦虑症包含一系列病症，包括广泛性焦虑症、恐惧症、恐慌症、社交焦虑症和创伤后应激障碍 (PTSD)。几乎三分之一的女性和近五分之一的男性一生中至少会经历其中一种情况。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p15",
+            "en": "Mood disorders include both depression and bipolar disorder. More than one in three women and one in four men will experience at least one of these. The sex gap here is explained by differences in rates of depression, rather than bipolar disorder.",
+            "zh": "情绪障碍包括抑郁症和双相情感障碍。超过三分之一的女性和四分之一的男性至少会经历其中一种情况。这里的性别差距是用抑郁症发病率的差异来解释的，而不是双相情感障碍。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p16",
+            "en": "Finally, we see that substance use disorders — whether that’s alcohol or other drugs — are the opposite. They’re more common among men. Alcohol or drug abuse has a much less stringent definition, so its rates are far higher than dependence on a particular substance.",
+            "zh": "最后，我们发现物质使用障碍——无论是酒精还是其他药物——是相反的。它们在男性中更常见。酒精或药物滥用的定义不太严格，因此其发生率远高于对特定物质的依赖。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p17",
+            "en": "People can often experience multiple mental health disorders in their lifetime. It’s fairly common that someone with depression also experiences anxiety, or that someone with an addiction to alcohol has a history of depression or PTSD. So, to estimate the share of people who will experience any mental health disorder in their lifetime, we can’t just add all of these shares together.",
+            "zh": "人们在一生中经常会经历多种心理健康障碍。患有抑郁症的人也会经历焦虑，或者酗酒的人有抑郁症或创伤后应激障碍（PTSD）病史，这是相当常见的。因此，要估计一生中会经历任何精神健康障碍的人的比例，我们不能只是将所有这些比例加在一起。"
+          },
+          {
+            "id": "our-world-in-data-around-half-of-people-will-experience-cdcdcd6-p18",
+            "en": "The authors do provide a separate estimate, though, and conclude that around half of people can expect to develop at least one of the mental health disorders studied in this article by the time they’re 75.2",
+            "zh": "不过，作者确实提供了单独的估计，并得出结论，大约一半的人预计在 75.2 岁时会患上至少一种本文研究的精神健康障碍"
+          }
+        ],
+        "phrases": [
+          {
+            "phrase": "mental health",
+            "zhMeaning": "心理健康",
+            "enDefinition": "One's emotional well-being, especially with reference to one's outlook on life, ability to cope with stress or the absence of a mental disorder.",
+            "example": "How common are mental health issues?"
+          },
+          {
+            "phrase": "share of people",
+            "zhMeaning": "人的比例",
+            "enDefinition": "A multi-word expression used in this article: “International health statistics often publish estimates on the share of people who have a mental health disorder at a given point in time.”",
+            "example": "International health statistics often publish estimates on the share of people who have a mental health disorder at a given point in time."
+          },
+          {
+            "phrase": "bipolar disorder",
+            "zhMeaning": "躁郁症",
+            "enDefinition": "A multi-word expression used in this article: “In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse.”",
+            "example": "In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse."
+          },
+          {
+            "phrase": "global burden of disease study",
+            "zhMeaning": "全球疾病负担研究",
+            "enDefinition": "A multi-word expression used in this article: “For example, the Global Burden of Disease study estimates that in 2023, 5% of people in the United States had depression.”",
+            "example": "For example, the Global Burden of Disease study estimates that in 2023, 5% of people in the United States had depression."
+          },
+          {
+            "phrase": "alcohol dependence and abuse",
+            "zhMeaning": "酒精依赖和滥用",
+            "enDefinition": "A multi-word expression used in this article: “In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse.”",
+            "example": "In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse."
+          },
+          {
+            "phrase": "cumulative risk",
+            "zhMeaning": "累积风险",
+            "enDefinition": "A multi-word expression used in this article: “As these interviews include people at very different stages in their lives, they can help build up a model of how the cumulative risk of a mental illness develops with age.”",
+            "example": "As these interviews include people at very different stages in their lives, they can help build up a model of how the cumulative risk of a mental illness develops with age."
+          },
+          {
+            "phrase": "three women",
+            "zhMeaning": "三个女人",
+            "enDefinition": "A multi-word expression used in this article: “In the first panel, for example, you can see that by the age of 75, one in three women has experienced depression at some point in their lives.”",
+            "example": "In the first panel, for example, you can see that by the age of 75, one in three women has experienced depression at some point in their lives."
+          },
+          {
+            "phrase": "men and women",
+            "zhMeaning": "男女",
+            "enDefinition": "A multi-word expression used in this article: “In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse.”",
+            "example": "In the chart below, you can see these cumulative risk curves for men and women across four mental health disorders: depression, anxiety disorders, bipolar disorder, and alcohol dependence and abuse."
+          },
+          {
+            "phrase": "prevalence of these disorders",
+            "zhMeaning": "这些疾病的患病率",
+            "enDefinition": "A multi-word expression used in this article: “These are structured diagnostic interviews, and from there, researchers can understand the prevalence of these disorders and when they tend to begin in someone’s life.”",
+            "example": "These are structured diagnostic interviews, and from there, researchers can understand the prevalence of these disorders and when they tend to begin in someone’s life."
+          }
+        ]
+      },
+      {
+        "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614",
+        "source": "The Conversation",
+        "authors": [
+          "Alan Collins"
+        ],
+        "sourceUrl": "https://theconversation.com/scientists-find-hidden-traces-of-an-ancient-mountain-range-bigger-than-anything-on-earth-today-297510",
+        "publishedAt": "2026-12-02",
+        "titleEn": "Scientists find hidden traces of an ancient mountain range bigger than anything on Earth today",
+        "titleZh": "科学家发现了比当今地球上任何山脉都大的古代山脉的隐藏痕迹",
+        "dekEn": "The mountain range may be a major reason why we are here on Earth.",
+        "dekZh": "山脉可能是我们来到地球的一个主要原因。",
+        "topic": "technology",
+        "topicLabel": "科技与创新",
+        "difficulty": "雅思 6.5 · 托福 85",
+        "wordCount": 572,
+        "readingMinutes": 21,
+        "image": "https://images.theconversation.com/files/774941/original/file-20261130-62-rehpkm.jpg?ixlib=rb-4.1.1&rect=0%2C164%2C4368%2C2184&q=45&auto=format&w=1356&h=668&fit=crop",
+        "imageAlt": "来自 The Conversation 的编辑配图",
+        "imageCredit": "The Conversation",
+        "paragraphs": [
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p1",
+            "en": "Row-on-row of white mountains as far as the eastern horizon, and only cut off by the airplane wing. This is the view you see when you fly over the tallest peaks of the Himalayan chain near northern Pakistan.",
+            "zh": "白色山脉鳞次栉比，一直延伸到东方地平线，只被机翼隔断。这是当您飞越巴基斯坦北部附近喜马拉雅山脉的最高峰时看到的景色。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p2",
+            "en": "It’s the highest part of Earth today. But it wasn’t always so.",
+            "zh": "这是当今地球最高的部分。但情况并非总是如此。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p3",
+            "en": "In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history.",
+            "zh": "在地质学会发表的一篇新论文中，我和同事们报告了过去十亿年——而且很可能是地球历史上——最长、最宽和最高的山脉。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p4",
+            "en": "This ancient range is known as the East African Orogen (“orogen” being a scientific word for mountain range) and its remains are found throughout East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica.",
+            "zh": "这个古老的山脉被称为东非造山带（“造山带”是山脉的科学术语），其遗迹遍布东非、阿拉伯、土耳其、马达加斯加、斯里兰卡、印度南部和东南极洲。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p5",
+            "en": "This mountain range may also be a major reason why we are here on Earth.",
+            "zh": "这座山脉也可能是我们来到地球的一个主要原因。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p6",
+            "en": "In geological terms, the Himalaya are quite young. They began to form between roughly 40–50 million years ago, when the Indian and Eurasian plates collided.",
+            "zh": "从地质角度来看，喜马拉雅山相当年轻。它们开始形成于大约 40 至 5000 万年前，当时印度板块和欧亚板块碰撞。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p7",
+            "en": "There are mountain ranges on Earth today that are much older, for example in central Australia. But a growing view, led by research from scientists at the Australian National University, is allowing us to see that true Himalayan-scale mountains are rare in Earth’s history.",
+            "zh": "今天地球上的山脉要古老得多，例如澳大利亚中部。但在澳大利亚国立大学科学家的研究带领下，越来越多的观点让我们看到，真正的喜马拉雅规模的山脉在地球历史上是罕见的。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p8",
+            "en": "The mountains of central Australia would have been similar in scale to the European Alps, or the Rockies in North America – impressive, but no record holders.",
+            "zh": "澳大利亚中部山脉的规模与欧洲阿尔卑斯山或北美落基山脉相似——令人印象深刻，但没有记录保持者。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p9",
+            "en": "The East African Orogen, on the other hand, was a record holder. It stretched over 6,000 kilometres, bisected the Gondwana supercontinent and rose to heights just topping those of the modern Himalaya: at the centre of the mountain belt we estimate they formed a Tibet-like plateau that rose roughly seven to eight kilometres into the sky.",
+            "zh": "另一方面，东非造山带是纪录保持者。它绵延 6,000 多公里，将冈瓦纳超大陆一分为二，其高度刚刚超过现代喜马拉雅山：我们估计，在山脉中心，它们形成了一个类似西藏的高原，高约七到八公里。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p10",
+            "en": "Erosion is one of the key geological processes on our planet’s surface. It removes rocks from one place – such as the tops of mountains – and transports them elsewhere. It also dissolves elements and adds them to the oceans.",
+            "zh": "侵蚀是地球表面的关键地质过程之一。它将岩石从一处（例如山顶）移走，然后将其运送到其他地方。它还溶解元素并将其添加到海洋中。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p11",
+            "en": "When mountains erode, they leave a record in the chemistry of sedimentary rocks that form in oceans.",
+            "zh": "当山脉受到侵蚀时，它们会在海洋中形成的沉积岩的化学成分中留下记录。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p12",
+            "en": "One of the ways we can tell the age of such rocks is by looking for an isotope (a variant) of rubidium, a reasonably common element found together with potassium in your teeth, in soils, and in many rocks.",
+            "zh": "我们判断此类岩石年龄的方法之一是寻找铷的同位素（一种变体），铷是一种相当常见的元素，与钾一起存在于牙齿、土壤和许多岩石中。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p13",
+            "en": "Over inordinately long timelines of billions of years, this version of rubidium radioactively turns into an isotope of a different element, called strontium 87. The older the rock – the sort found in ancient continents – the more they accumulate small amounts of strontium 87.",
+            "zh": "经过数十亿年的漫长时间线，这种铷会放射性地转变为另一种元素的同位素，称为锶 87。岩石越古老（在古代大陆中发现的那种岩石），它们积累的少量锶 87 就越多。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p14",
+            "en": "When these ancient rocks get thrust up into mountains, which then erode, strontium 87 gets dissolved by rain and rivers and washed into the oceans. This subtly changes the chemistry of the oceans, leaving a “fingerprint” of these ancient mountains.",
+            "zh": "当这些古老的岩石被推入山脉并受到侵蚀时，锶 87 会被雨水和河流溶解并冲入海洋。这巧妙地改变了海洋的化学成分，留下了这些古老山脉的“指纹”。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p15",
+            "en": "Even better for geologists, limestones which form in the oceans, include some strontium when they crystallise, preserving the chemistry of the ancient ocean in the chemistry of the rocks.",
+            "zh": "对于地质学家来说，更好的是，海洋中形成的石灰岩在结晶时含有一些锶，从而在岩石的化学成分中保留了古代海洋的化学成分。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p16",
+            "en": "Modern oceans are rich in strontium 87 that’s coming from ancient rocks exposed in the Himalaya.",
+            "zh": "现代海洋富含锶 87，它来自喜马拉雅山裸露的古代岩石。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p17",
+            "en": "The only other time over the last billion years where a similar rise of strontium 87 occurs is during the time of the East African Orogen.",
+            "zh": "过去十亿年来唯一一次发生类似的锶 87 上升的时间是在东非造山带时期。"
+          },
+          {
+            "id": "the-conversation-scientists-find-hidden-traces-of-an-8888614-p18",
+            "en": "By working with colleagues in India, Madagascar, East Africa, Sri Lanka and Arabia, we collected rocks from these places and used the chemistry of the minerals within them to work out how much rock they had been buried under when they were part of the East African Orogen.",
+            "zh": "通过与印度、马达加斯加、东非、斯里兰卡和阿拉伯的同事合作，我们从这些地方收集了岩石，并利用其中矿物的化学成分来计算出当它们是东非造山带的一部分时，它们被埋在了多少岩石下。"
+          }
+        ],
+        "phrases": [
+          {
+            "phrase": "east african orogen",
+            "zhMeaning": "东非造山带",
+            "enDefinition": "A multi-word expression used in this article: “This ancient range is known as the East African Orogen (“orogen” being a scientific word for mountain range) and its remains are found throughout East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica.”",
+            "example": "This ancient range is known as the East African Orogen (“orogen” being a scientific word for mountain range) and its remains are found throughout East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica."
+          },
+          {
+            "phrase": "mountain range",
+            "zhMeaning": "山脉",
+            "enDefinition": "A multi-word expression used in this article: “In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history.”",
+            "example": "In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history."
+          },
+          {
+            "phrase": "southern india and east antarctica",
+            "zhMeaning": "印度南部和南极洲东部",
+            "enDefinition": "A multi-word expression used in this article: “This ancient range is known as the East African Orogen (“orogen” being a scientific word for mountain range) and its remains are found throughout East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica.”",
+            "example": "This ancient range is known as the East African Orogen (“orogen” being a scientific word for mountain range) and its remains are found throughout East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica."
+          },
+          {
+            "phrase": "highest part of earth today",
+            "zhMeaning": "今天地球最高的部分",
+            "enDefinition": "A multi-word expression used in this article: “It’s the highest part of Earth today.”",
+            "example": "It’s the highest part of Earth today."
+          },
+          {
+            "phrase": "small amounts of strontium 87",
+            "zhMeaning": "少量的锶87",
+            "enDefinition": "A multi-word expression used in this article: “The older the rock – the sort found in ancient continents – the more they accumulate small amounts of strontium 87.”",
+            "example": "The older the rock – the sort found in ancient continents – the more they accumulate small amounts of strontium 87."
+          },
+          {
+            "phrase": "india madagascar east africa",
+            "zhMeaning": "印度 马达加斯加 东非",
+            "enDefinition": "A multi-word expression used in this article: “By working with colleagues in India, Madagascar, East Africa, Sri Lanka and Arabia, we collected rocks from these places and used the chemistry of the minerals within them to work out how much rock they had been buried under when they were part of the East African Orogen.”",
+            "example": "By working with colleagues in India, Madagascar, East Africa, Sri Lanka and Arabia, we collected rocks from these places and used the chemistry of the minerals within them to work out how much rock they had been buried under when they were part of the East African Orogen."
+          },
+          {
+            "phrase": "turkey madagascar sri lanka",
+            "zhMeaning": "土耳其 马达加斯加 斯里兰卡",
+            "enDefinition": "A multi-word expression used in this article: “This ancient range is known as the East African Orogen (“orogen” being a scientific word for mountain range) and its remains are found throughout East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica.”",
+            "example": "This ancient range is known as the East African Orogen (“orogen” being a scientific word for mountain range) and its remains are found throughout East Africa, Arabia, Turkey, Madagascar, Sri Lanka, southern India and East Antarctica."
+          },
+          {
+            "phrase": "indian and eurasian plates",
+            "zhMeaning": "印度板块和欧亚板块",
+            "enDefinition": "A multi-word expression used in this article: “They began to form between roughly 40–50 million years ago, when the Indian and Eurasian plates collided.”",
+            "example": "They began to form between roughly 40–50 million years ago, when the Indian and Eurasian plates collided."
+          },
+          {
+            "phrase": "last billion years –",
+            "zhMeaning": "过去十亿年——",
+            "enDefinition": "A multi-word expression used in this article: “In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history.”",
+            "example": "In a new paper published by the Geological Society, colleagues and I report the longest, widest and highest mountain range of the last billion years – and quite possibly of Earth’s history."
+          }
+        ]
+      }
+    ]
+  }
+]

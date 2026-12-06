@@ -1,0 +1,469 @@
+[
+  {
+    "date": "2026-12-06",
+    "issueLabel": "第 01 期",
+    "curatorNote": "从一座正在加速开放的自由贸易港，到跨境药企的合作，再到走向海外的中国书法。今天的三篇文章，分别观察经济、产业与文化如何跨越边界。",
+    "articles": [
+      {
+        "id": "hainan-ftp-opportunities",
+        "source": "China Daily",
+        "authors": ["China Daily"],
+        "sourceUrl": "https://www.chinadaily.com.cn/a/202612/06/WS6b149b48e4b03ebf851a0811.html",
+        "publishedAt": "2026-12-06",
+        "titleEn": "Hainan FTP brings more opportunities for businesses",
+        "titleZh": "海南自贸港为企业带来更多机遇",
+        "dekEn": "A new generation of entrepreneurs is testing how free trade, cross-border data and island-wide customs operations can change the way businesses reach the world.",
+        "dekZh": "新一代创业者正在检验自由贸易、跨境数据和全岛封关运作，如何改变企业走向世界的方式。",
+        "topic": "finance",
+        "topicLabel": "商业与开放",
+        "difficulty": "雅思 7.0 · 托福 96",
+        "wordCount": 633,
+        "readingMinutes": 22,
+        "image": "/images/hainan-trade.svg",
+        "imageAlt": "以深青色海港、集装箱和货轮构成的编辑插画",
+        "imageCredit": "晨读外刊概念插画",
+        "paragraphs": [
+          {
+            "id": "hainan-p1",
+            "en": "HAIKOU — Inside an office at Fullsing Internet Industrial Park in South China's Hainan province, Zhou Jian is using AI-generated models to showcase a garment company's latest designs to overseas customers.",
+            "zh": "海口——在海南复兴城互联网信息产业园的一间办公室里，周健正通过人工智能生成的模特，向海外客户展示一家服装企业的最新设计。"
+          },
+          {
+            "id": "hainan-p2",
+            "en": "\"We supply quality products at competitive prices. Welcome to ask for details and quotation,\" Zhou told customers online.",
+            "zh": "“我们以有竞争力的价格提供优质产品。欢迎咨询详情和报价。”周健在线上对客户说。"
+          },
+          {
+            "id": "hainan-p3",
+            "en": "This is a typical day at Hainan Gengniu Network Technology Co, Ltd, a startup helping Chinese companies expand overseas. In late October 2026, the company moved its entire team and business to the park in Haikou, Hainan's capital.",
+            "zh": "这是海南耕牛网络科技有限公司的日常。这家初创企业帮助中国企业拓展海外市场。2026年10月底，公司将整个团队和业务迁到了海南省会海口的产业园。"
+          },
+          {
+            "id": "hainan-p4",
+            "en": "\"With Hainan's location advantage — backing onto the mainland and facing Southeast Asia plus the institutional dividends brought by island-wide special customs operations, we made up our minds to put down roots in Fullsing,\" said Zhou, general manager of the company. \"Compliant cross-border data flow gives us the confidence to do business here. It provides solid ground for our entrepreneurial dreams.\"",
+            "zh": "“海南背靠内地、面向东南亚，具有区位优势，再加上全岛封关运作带来的制度红利，我们下定决心扎根复兴城。”公司总经理周健说，“合规的跨境数据流动让我们有信心在这里开展业务，也为创业梦想提供了坚实基础。”"
+          },
+          {
+            "id": "hainan-p5",
+            "en": "Over the past year, the company has served more than 50 foreign trade enterprises, covering areas of garments, general merchandise and healthcare, with daily cross-border turnover stable at $2,000 to $3,000, Zhou added.",
+            "zh": "周健补充说，过去一年，公司已服务50多家外贸企业，业务涵盖服装、日用百货和医疗健康，每日跨境营业额稳定在2000至3000美元。"
+          },
+          {
+            "id": "hainan-p6",
+            "en": "The company's experience offers a glimpse of a much bigger story: the rapid development of the Hainan Free Trade Port since island-wide special customs operations began on Dec 18, 2025.",
+            "zh": "这家公司的经历折射出一个更大的故事：自2025年12月18日全岛封关运作启动以来，海南自由贸易港快速发展。"
+          },
+          {
+            "id": "hainan-p7",
+            "en": "According to official figures released at a promotional event for the Hainan FTP at the 2026 Boao Forum for Entrepreneurs, which concluded on Friday, the island's goods trade imports and exports surged 49.8 percent year-on-year in the first three quarters this year, the second-fastest growth rate in the country, while service trade imports and exports grew 11.7 percent.",
+            "zh": "据2026年博鳌企业家论坛期间海南自贸港推介活动发布的官方数据，今年前三季度，海南货物贸易进出口同比增长49.8%，增速位居全国第二；服务贸易进出口增长11.7%。该论坛于周五闭幕。"
+          },
+          {
+            "id": "hainan-p8",
+            "en": "Hainan has seen solid progress since the free trade port launched island-wide special customs operations. Since Dec 18 last year, newly registered enterprises, newly added foreign-funded enterprises and newly filed foreign trade enterprises grew by 61.1 percent, 29.6 percent and 26.3 percent year-on-year, respectively, official figures showed.",
+            "zh": "自海南自贸港启动全岛封关运作以来，当地取得了扎实进展。官方数据显示，自去年12月18日以来，新注册企业、新增外资企业和新备案外贸企业同比分别增长61.1%、29.6%和26.3%。"
+          },
+          {
+            "id": "hainan-p9",
+            "en": "Meanwhile, the island province has established partnerships with 46 free trade zones and ports at home and abroad, conducts trade with more than 220 countries and regions, and has drawn investment from 180 countries and regions.",
+            "zh": "与此同时，海南已与国内外46个自由贸易区和港口建立合作伙伴关系，与220多个国家和地区开展贸易，并吸引来自180个国家和地区的投资。"
+          },
+          {
+            "id": "hainan-p10",
+            "en": "Businesses are directly feeling the benefits of the policy dividends. On Nov 3, a batch of medicine from Venturepharm Pharmaceutical (Hainan) Co, Ltd became the first domestic sale on the island to enjoy the policy of duty-free island sales of value-added processed goods.",
+            "zh": "企业正直接感受到政策红利。11月3日，海南先声药业有限公司的一批药品成为全岛首单享受加工增值货物内销免关税政策的本地销售。"
+          },
+          {
+            "id": "hainan-p11",
+            "en": "\"The rules are now clear on whether value-added processed products can be sold on the island. That means we can arrange our supply chain much more flexibly,\" said He Xia, the company's supply chain manager.",
+            "zh": "“加工增值产品能否在岛内销售，现在规则已经明确。这意味着我们可以更灵活地安排供应链。”该公司供应链经理何霞说。"
+          },
+          {
+            "id": "hainan-p12",
+            "en": "The benefits are tangible. By Sept 30 this year, zero-tariff imports had totaled 4.29 billion yuan ($639.8 million) with 720 million yuan in duties waived since island-wide special customs operations began, and tariff-free domestic sales of value-added processed goods reached 910 million yuan.",
+            "zh": "这些收益切实可见。截至今年9月30日，全岛封关运作以来零关税进口额累计42.9亿元，减免税款7.2亿元；加工增值货物内销免关税货值达到9.1亿元。"
+          },
+          {
+            "id": "hainan-p13",
+            "en": "The development of the Hainan FTP is also helping many companies reach more customers overseas. In February this year, Zijin Mining Group Co, Ltd moved its overseas operations center to the coastal city of Sanya in Hainan.",
+            "zh": "海南自贸港的发展也帮助许多企业接触到更多海外客户。今年2月，紫金矿业集团股份有限公司将海外运营中心迁至海南滨海城市三亚。"
+          },
+          {
+            "id": "hainan-p14",
+            "en": "\"Sanya's unique location and stacked policy advantages make it an ideal base for our overseas operations,\" said Wu Jianhui, executive vice-president of Zijin Mining.",
+            "zh": "“三亚独特的区位和叠加的政策优势，使其成为我们海外运营的理想基地。”紫金矿业执行副总裁吴建辉说。"
+          },
+          {
+            "id": "hainan-p15",
+            "en": "\"We are full of confidence in Hainan's future,\" said Zhou Jian, the Gengniu company general manager.",
+            "zh": "耕牛公司总经理周健说：“我们对海南的未来充满信心。”"
+          }
+        ],
+        "phrases": [
+          {
+            "phrase": "competitive prices",
+            "zhMeaning": "有竞争力的价格",
+            "enDefinition": "Prices that compare favorably with those offered by other businesses."
+          },
+          {
+            "phrase": "made up our minds",
+            "aliases": ["make up our minds", "make up one's mind"],
+            "zhMeaning": "下定决心",
+            "enDefinition": "Reached a firm decision to do something."
+          },
+          {
+            "phrase": "put down roots",
+            "zhMeaning": "扎根；在一个地方长期发展",
+            "enDefinition": "Settle permanently in a place or establish a lasting presence."
+          },
+          {
+            "phrase": "cross-border data flow",
+            "zhMeaning": "跨境数据流动",
+            "enDefinition": "The movement of data across national or regional borders."
+          },
+          {
+            "phrase": "policy dividends",
+            "zhMeaning": "政策红利",
+            "enDefinition": "Benefits created for businesses or society by government policies."
+          },
+          {
+            "phrase": "at home and abroad",
+            "zhMeaning": "在国内外",
+            "enDefinition": "In both domestic and foreign places."
+          },
+          {
+            "phrase": "zero-tariff imports",
+            "zhMeaning": "零关税进口",
+            "enDefinition": "Imported goods that are exempt from customs tariffs."
+          },
+          {
+            "phrase": "tariff-free domestic sales",
+            "zhMeaning": "免关税内销",
+            "enDefinition": "Sales within the domestic market that are exempt from tariffs."
+          },
+          {
+            "phrase": "value-added processed goods",
+            "zhMeaning": "加工增值货物",
+            "enDefinition": "Goods whose value has increased through processing before sale."
+          },
+          {
+            "phrase": "foreign-funded enterprises",
+            "zhMeaning": "外资企业",
+            "enDefinition": "Enterprises funded by foreign investment."
+          },
+          {
+            "phrase": "island-wide special customs operations",
+            "zhMeaning": "全岛封关运作",
+            "enDefinition": "Special customs arrangements covering the entire island."
+          }
+        ]
+      },
+      {
+        "id": "mnc-drugmakers-china",
+        "source": "China Daily",
+        "authors": ["Li Jing"],
+        "sourceUrl": "https://www.chinadaily.com.cn/a/202612/05/WS6b135203e4b03ebf851a069b.html",
+        "publishedAt": "2026-12-05",
+        "titleEn": "MNC drugmakers widen reliance on Chinese partners",
+        "titleZh": "跨国药企日益倚重中国合作伙伴",
+        "dekEn": "Commercial partnerships are changing how global pharmaceutical companies bring complex medicines to China's vast market.",
+        "dekZh": "商业合作正在改变全球制药企业把复杂药物引入中国庞大市场的方式。",
+        "topic": "technology",
+        "topicLabel": "医药与科技",
+        "difficulty": "雅思 7.5 · 托福 102",
+        "wordCount": 659,
+        "readingMinutes": 23,
+        "image": "/images/biopharma.svg",
+        "imageAlt": "以酒红色、米色和分子结构构成的医药编辑插画",
+        "imageCredit": "晨读外刊概念插画",
+        "paragraphs": [
+          {
+            "id": "pharma-p1",
+            "en": "The recent approval of British drugmaker GSK's hepatitis B treatment in China highlights how multinational pharmaceutical companies can draw on the commercial expertise of local partners to bring innovative medicines to market more efficiently.",
+            "zh": "英国制药企业葛兰素史克的乙肝治疗药物近日在中国获批，凸显跨国药企如何借助本地合作方的商业专长，更高效地将创新药物推向市场。"
+          },
+          {
+            "id": "pharma-p2",
+            "en": "The National Medical Products Administration granted marketing approval for GSK's bepirovirsen on Nov 26. According to GSK, it is the world's first medicine approved specifically to achieve a functional cure for chronic hepatitis B. The drug has also been approved in Japan, the United States and Canada.",
+            "zh": "11月26日，国家药品监督管理局批准葛兰素史克的贝普若韦生上市。葛兰素史克表示，这是全球首个获批专门用于实现慢性乙型肝炎功能性治愈的药物。该药也已在美国、日本和加拿大获批。"
+          },
+          {
+            "id": "pharma-p3",
+            "en": "GSK reached an exclusive agreement in May with Chia Tai Tianqing Pharmaceutical Group, a subsidiary of Hong Kong-listed Sino Biopharmaceutical, to handle imports, distribution, hospital access and promotion on the Chinese mainland.",
+            "zh": "今年5月，葛兰素史克与港股上市公司中国生物制药的子公司正大天晴药业集团达成独家协议，由后者负责该药在中国内地的进口、分销、医院准入和推广。"
+          },
+          {
+            "id": "pharma-p4",
+            "en": "Under an initial five-and-a-half-year supply agreement, Chia Tai Tianqing will purchase the drug from GSK and recognize revenue from product sales. GSK will retain responsibility for regulatory affairs, quality control and drug safety monitoring.",
+            "zh": "根据一项初始期限为五年半的供应协议，正大天晴将从葛兰素史克采购该药，并确认药品销售收入。葛兰素史克将继续负责监管事务、质量控制和药物安全监测。"
+          },
+          {
+            "id": "pharma-p5",
+            "en": "Chu Lei, a researcher at the Healthcare Executive Institute, said such partnerships can help MNC drugmakers reduce operating costs and their local partners make better use of existing resources.",
+            "zh": "医疗健康管理研究所研究员褚雷表示，此类合作可以帮助跨国药企降低运营成本，也让本地合作伙伴更好地利用现有资源。"
+          },
+          {
+            "id": "pharma-p6",
+            "en": "With a commercial network covering more than 5,000 medical institutions in China, Chia Tai Tianqing can help GSK avoid the cost of building a separate sales network, while improving the productivity of its own liver-disease team, Chu said.",
+            "zh": "褚雷说，正大天晴的商业网络覆盖中国5000多家医疗机构，既可以帮助葛兰素史克省下另建销售网络的成本，也能提高其自身肝病团队的工作效率。"
+          },
+          {
+            "id": "pharma-p7",
+            "en": "Such arrangements are not new. In 2022, Chinese drugmaker Innovent Biologics secured exclusive commercialization rights on the Chinese mainland for two cancer medicines from US pharmaceutical company Eli Lilly.",
+            "zh": "此类安排并不新鲜。2022年，中国药企信达生物就获得了美国制药公司礼来两款癌症药物在中国内地的独家商业化权益。"
+          },
+          {
+            "id": "pharma-p8",
+            "en": "Sino Biopharmaceutical has extended its partnership with GSK to other therapeutic areas. In July, the company secured commercialization rights on the Chinese mainland for two of GSK's respiratory medicines.",
+            "zh": "中国生物制药已将同葛兰素史克的合作拓展到其他治疗领域。今年7月，该公司获得葛兰素史克两款呼吸系统药物在中国内地的商业化权益。"
+          },
+          {
+            "id": "pharma-p9",
+            "en": "Eric Tse, CEO of Sino Biopharmaceutical, said in June that companies should retain control over intellectual property and key technologies while working with partners that have complementary strengths in areas such as clinical operations and commercialization.",
+            "zh": "中国生物制药首席执行官谢承润6月表示，企业在与合作方协作时，应继续掌握知识产权和关键技术，同时借助伙伴在临床运营和商业化等领域的互补优势。"
+          },
+          {
+            "id": "pharma-p10",
+            "en": "Revenue from innovative medicines and out-licensing agreements rose 44.3 percent year-on-year to 8.79 billion yuan ($1.3 billion) in the first half of this year, accounting for 45.2 percent of the company's total revenue, up from about 35 percent a year earlier.",
+            "zh": "今年上半年，创新药及对外授权协议收入同比增长44.3%，达到87.9亿元，占公司总收入的45.2%，高于一年前约35%的占比。"
+          },
+          {
+            "id": "pharma-p11",
+            "en": "Carol Dou and Sunny Chen, analysts at Singapore-based brokerage UOB Kay Hian, said in a research report in November that the addition of GSK's medicines to Sino Biopharmaceutical's product portfolio, together with new product launches and rising licensing income, would help the company meet its target.",
+            "zh": "新加坡券商大华继显的分析师 Carol Dou 和 Sunny Chen 在11月的一份研究报告中表示，葛兰素史克药物加入中国生物制药产品组合，加上新产品上市和授权收入增长，将帮助公司实现目标。"
+          },
+          {
+            "id": "pharma-p12",
+            "en": "Chu cautioned, however, that commercializing overseas medicines does not necessarily translate into higher profits. Returns for Chia Tai Tianqing will depend on pricing, sales volumes, procurement costs and operating expenditure, he added.",
+            "zh": "不过，褚雷提醒，将海外药物商业化并不一定意味着更高利润。他补充说，正大天晴的回报将取决于定价、销量、采购成本和运营支出。"
+          },
+          {
+            "id": "pharma-p13",
+            "en": "Bepirovirsen could also face competition from treatments being developed by domestic drugmakers. Jiangsu Hengrui Pharmaceuticals has advanced its RNA-targeting hepatitis B treatment to phase III trials, while Fujian Cosunter Pharmaceutical has completed enrollment in a mid-stage trial of an all-oral combination therapy.",
+            "zh": "贝普若韦生还可能面临本土药企在研疗法的竞争。江苏恒瑞医药已将其靶向RNA的乙肝疗法推进到三期临床试验；福建广生堂药业则已完成一种全口服联合疗法中期试验的患者入组。"
+          },
+          {
+            "id": "pharma-p14",
+            "en": "According to GSK, pooled results from two phase III trials showed a functional cure rate of 19 percent, compared with zero in the placebo group. A functional cure means that viral DNA and surface antigen remain undetectable for at least 24 weeks after all treatment has ended.",
+            "zh": "葛兰素史克称，两项三期试验的汇总结果显示，该药的功能性治愈率为19%，安慰剂组为零。功能性治愈是指在所有治疗结束后至少24周内，病毒DNA和表面抗原持续检测不到。"
+          },
+          {
+            "id": "pharma-p15",
+            "en": "The drug is approved for use alongside existing antiviral medicines in adults without cirrhosis who have received antiviral treatment for at least six months and meet specific viral marker requirements.",
+            "zh": "该药获批与现有抗病毒药物联合使用，适用于未患肝硬化、已接受至少六个月抗病毒治疗且符合特定病毒标志物要求的成人患者。"
+          }
+        ],
+        "phrases": [
+          {
+            "phrase": "commercial expertise",
+            "zhMeaning": "商业专长；商业化经验",
+            "enDefinition": "Specialized knowledge and experience in selling and distributing products."
+          },
+          {
+            "phrase": "bring innovative medicines to market",
+            "zhMeaning": "将创新药物推向市场",
+            "enDefinition": "Complete development and approval so that a new medicine can be sold."
+          },
+          {
+            "phrase": "marketing approval",
+            "zhMeaning": "上市许可",
+            "enDefinition": "Official permission for a medicine or product to be sold."
+          },
+          {
+            "phrase": "functional cure",
+            "zhMeaning": "功能性治愈",
+            "enDefinition": "A condition in which signs of disease remain undetectable after treatment ends."
+          },
+          {
+            "phrase": "intellectual property",
+            "zhMeaning": "知识产权",
+            "enDefinition": "Legally protected creations, inventions and other intangible assets."
+          },
+          {
+            "phrase": "clinical operations",
+            "zhMeaning": "临床运营",
+            "enDefinition": "The work involved in planning, running and managing clinical trials."
+          },
+          {
+            "phrase": "all-oral combination therapy",
+            "zhMeaning": "全口服联合疗法",
+            "enDefinition": "Treatment using a combination of medicines that are all taken by mouth."
+          },
+          {
+            "phrase": "five-and-a-half-year supply agreement",
+            "zhMeaning": "五年半供应协议",
+            "enDefinition": "A supply contract lasting for five and a half years."
+          },
+          {
+            "phrase": "out-licensing agreements",
+            "zhMeaning": "对外授权协议",
+            "enDefinition": "Agreements that grant rights to another company."
+          },
+          {
+            "phrase": "RNA-targeting hepatitis B treatment",
+            "zhMeaning": "靶向 RNA 的乙肝疗法",
+            "enDefinition": "A hepatitis B treatment designed to act on a specific RNA molecule."
+          },
+          {
+            "phrase": "mid-stage trial",
+            "zhMeaning": "中期试验",
+            "enDefinition": "The middle phase of a clinical research trial."
+          }
+        ]
+      },
+      {
+        "id": "calligraphy-switzerland",
+        "source": "China Daily",
+        "authors": ["Deng Zhangyu", "Chen Ye", "Liu Mingtai"],
+        "sourceUrl": "https://www.chinadaily.com.cn/a/202612/05/WS6b134df7e4b03ebf851a0686.html",
+        "publishedAt": "2026-12-05",
+        "titleEn": "From Shaoxing to Switzerland, Chinese calligraphy finds new fans",
+        "titleZh": "从绍兴到瑞士，中国书法收获新知音",
+        "dekEn": "Across borders and professions, an ancient art is becoming a disciplined daily practice, a form of rehabilitation and a window into Chinese culture.",
+        "dekZh": "跨越国界与职业，一门古老艺术正成为日复一日的修炼、身体康复的方式，以及理解中国文化的窗口。",
+        "topic": "culture",
+        "topicLabel": "文化与传承",
+        "difficulty": "雅思 7.0 · 托福 98",
+        "wordCount": 827,
+        "readingMinutes": 28,
+        "image": "/images/calligraphy.svg",
+        "imageAlt": "以黑色笔触、山水弧线和朱红印章构成的书法编辑插画",
+        "imageCredit": "晨读外刊概念插画",
+        "paragraphs": [
+          {
+            "id": "calligraphy-p1",
+            "en": "For 35 years, Swiss veterinary ophthalmologist Nicolas Murisier has kept a daily appointment with brush, ink and paper. Two hours a day, without fail, he copies classic Chinese calligraphy. What might look like a quiet hobby is in fact precise hand training for treating animals with eye disease.",
+            "zh": "35年来，瑞士兽医眼科医生尼古拉·穆里西耶每天都会与笔墨纸砚相约。他每天坚持两小时临摹中国书法，从未间断。这项看似安静的爱好，实际上是在为治疗动物眼病进行精确的手部训练。"
+          },
+          {
+            "id": "calligraphy-p2",
+            "en": "\"Calligraphy is more than an art for me. It is a way to train precision and strength in my hands. It helps ease the pain of animals and brings me joy in my work,\" he said.",
+            "zh": "“书法对我来说不只是一种艺术。它是一种训练手部精准度和力量的方式，能帮助减轻动物的痛苦，也给我的工作带来快乐。”他说。"
+          },
+          {
+            "id": "calligraphy-p3",
+            "en": "Murisier is one of the students at the Lanting Academy of Calligraphy, an overseas program run by the Lanting School of Calligraphy at Shaoxing University in Shaoxing, Zhejiang province, in at least 19 countries.",
+            "zh": "穆里西耶是兰亭书法学院的学生之一。该学院由浙江绍兴文理学院兰亭书法艺术学院创办，其海外项目已覆盖至少19个国家。"
+          },
+          {
+            "id": "calligraphy-p4",
+            "en": "For Dagmar Anex, another Swiss student of the program, Chinese calligraphy has also long been a part of daily life. She used a humorous image to explain its charm.",
+            "zh": "另一位参加该项目的瑞士学生达格玛·阿内克斯，也早已把中国书法融入日常生活。她用了一个幽默的比喻来解释书法的魅力。"
+          },
+          {
+            "id": "calligraphy-p5",
+            "en": "Anex said that when she goes hunting with her husband, she always thinks they are about to catch the mallard, but it keeps flying farther away. Chinese calligraphy is similar; it seems within reach, but a deeper realm is always waiting to be explored, she added.",
+            "zh": "阿内克斯说，她和丈夫去打猎时，总觉得马上就能抓到野鸭，可它总会飞得更远。她补充说，中国书法也是如此：看似触手可及，却总有一个更深的境界等待探索。"
+          },
+          {
+            "id": "calligraphy-p6",
+            "en": "Eric Musy, a Swiss architect, said Chinese calligraphy became \"a form of rehabilitation\" that helped him recover from hemiplegia, or paralysis of muscles on one side of the body.",
+            "zh": "瑞士建筑师埃里克·穆西说，中国书法成了一种“康复方式”，帮助他从偏瘫中恢复。偏瘫是指身体一侧肌肉出现瘫痪。"
+          },
+          {
+            "id": "calligraphy-p7",
+            "en": "Eight years ago, a stroke left Musy partially paralyzed. Through sheer determination, he stuck with his rehabilitation routine — especially his daily calligraphy practice — and eventually recovered. Calligraphy is not just a beautiful art; it also helps keep one's body active, mind calm and attitude positive, he said.",
+            "zh": "八年前，一次中风让穆西部分瘫痪。凭借顽强的意志，他坚持康复训练，尤其是每天练习书法，最终恢复过来。他说，书法不只是美的艺术，还能让身体保持活力、心境平和、态度积极。"
+          },
+          {
+            "id": "calligraphy-p8",
+            "en": "As China's cultural influence grows overseas, the traditional art of Chinese calligraphy, which was inscribed in 2009 on UNESCO's Representative List of the Intangible Cultural Heritage of Humanity, has found some very different fans abroad.",
+            "zh": "随着中国文化影响力在海外不断扩大，中国书法这一传统艺术也在海外收获了许多不同寻常的爱好者。2009年，中国书法被列入联合国教科文组织人类非物质文化遗产代表作名录。"
+          },
+          {
+            "id": "calligraphy-p9",
+            "en": "Wang Fei, who has long taught calligraphy in Switzerland, said Western learners often place Chinese calligraphy somewhere between science and philosophy.",
+            "zh": "长期在瑞士教授书法的王飞说，西方学习者常把中国书法放在科学与哲学之间理解。"
+          },
+          {
+            "id": "calligraphy-p10",
+            "en": "They like to connect it with the laws of the body, nature, philosophy and thought, and to draw positive energy from brush and ink, Wang said, adding that his students include musicians, lawyers, doctors and scientists.",
+            "zh": "王飞说，他们喜欢把书法同身体规律、自然、哲学和思想联系起来，从笔墨中汲取积极能量。他的学生中有音乐家、律师、医生和科学家。"
+          },
+          {
+            "id": "calligraphy-p11",
+            "en": "Sun Shilong, Party secretary of the Lanting School of Calligraphy, noted that overseas learners come with different starting points and needs. Some love calligraphy so much that they even come to China to systematically study the Chinese language, he said.",
+            "zh": "兰亭书法艺术学院党委书记孙仕龙表示，海外学习者的起点和需求各不相同。他说，有些人热爱书法，甚至专程来中国系统学习汉语。"
+          },
+          {
+            "id": "calligraphy-p12",
+            "en": "As of the end of November, the school's overseas program had reached 19 countries, including the United States, Switzerland, Nigeria, Malaysia and New Zealand, with 22 teaching sites set up in association with local universities and institutions.",
+            "zh": "截至11月底，该学院的海外项目已覆盖美国、瑞士、尼日利亚、马来西亚和新西兰等19个国家，并与当地高校和机构合作设立了22个教学点。"
+          },
+          {
+            "id": "calligraphy-p13",
+            "en": "\"Calligraphy is highly recognizable culturally. It sits at the core of Chinese culture and serves as a direct cultural window. It allows overseas learners to start with visual perception and gradually understand and experience Chinese culture in an all-around, immersive way,\" he said.",
+            "zh": "“书法具有很高的文化辨识度，处于中国文化的核心，是一扇直接的文化窗口。它让海外学习者从视觉感知出发，逐步以全面、沉浸的方式理解和体验中国文化。”他说。"
+          },
+          {
+            "id": "calligraphy-p14",
+            "en": "The learning model has also changed, Sun said. It is no longer just a beginner's brush-and-stroke session, but one that combines skills learning, cultural experience and immersive visits.",
+            "zh": "孙仕龙说，学习模式也发生了变化。它不再只是面向初学者的运笔练习，而是把技法学习、文化体验和沉浸式访问结合起来。"
+          },
+          {
+            "id": "calligraphy-p15",
+            "en": "In March, a group of Chinese calligraphy lovers from Switzerland visited Shaoxing for a two-week study tour. They toured a local yellow rice wine factory, watched Yue Opera and explored old buildings — feeling the culture behind the ink.",
+            "zh": "今年3月，一批来自瑞士的中国书法爱好者在绍兴进行了为期两周的研学之旅。他们参观当地黄酒厂、观看越剧、探访老建筑，感受笔墨背后的文化。"
+          },
+          {
+            "id": "calligraphy-p16",
+            "en": "Lavanyaa Tandukar, 19, from Nepal, has been in China for three months. She said she had heard of Chinese calligraphy before but had never tried it. The art \"offers great insights into Chinese culture and history. Chinese characters reflect Chinese history and show how the civilization developed over time\", she said.",
+            "zh": "19岁的拉瓦尼亚·坦杜卡尔来自尼泊尔，已在中国生活三个月。她说自己以前听说过中国书法，却从未尝试过。她表示，这门艺术“让人深刻了解中国文化和历史。汉字反映中国历史，也展现中华文明如何随时间发展”。"
+          },
+          {
+            "id": "calligraphy-p17",
+            "en": "Feng Wanru, a teacher at Jilin University, said the students — mostly 18 to 20 years old — are drawn to Chinese calligraphy's painterly expressiveness, even before they understand the characters.",
+            "zh": "吉林大学教师冯婉如说，这些学生大多18至20岁，他们在理解汉字之前，就已经被中国书法富有绘画性的表现力所吸引。"
+          },
+          {
+            "id": "calligraphy-p18",
+            "en": "When they copy xiaozhuan, or small seal script, characters for \"dragon\" and \"horse\", the shapes look vivid and lifelike, Feng said. \"In foreign students' eyes, calligraphy is a uniquely Chinese aesthetic,\" she added.",
+            "zh": "冯婉如说，当他们临摹“龙”和“马”的小篆字形时，这些形状显得生动而鲜活。她补充说：“在外国学生眼中，书法是一种独特的中国审美。”"
+          }
+        ],
+        "phrases": [
+          {
+            "phrase": "without fail",
+            "zhMeaning": "从不间断；必定",
+            "enDefinition": "Always, or with complete reliability."
+          },
+          {
+            "phrase": "within reach",
+            "zhMeaning": "触手可及；近在咫尺",
+            "enDefinition": "Close enough to be achieved or obtained."
+          },
+          {
+            "phrase": "intangible cultural heritage",
+            "zhMeaning": "非物质文化遗产",
+            "enDefinition": "Living cultural traditions, knowledge and practices passed between generations."
+          },
+          {
+            "phrase": "cultural window",
+            "zhMeaning": "文化窗口",
+            "enDefinition": "Something that offers a direct view into another culture."
+          },
+          {
+            "phrase": "learning model",
+            "zhMeaning": "学习模式",
+            "enDefinition": "The structure and method used for teaching and learning."
+          },
+          {
+            "phrase": "daily life",
+            "zhMeaning": "日常生活",
+            "enDefinition": "The ordinary activities and experiences of everyday living."
+          },
+          {
+            "phrase": "brush-and-stroke session",
+            "zhMeaning": "运笔练习课",
+            "enDefinition": "A lesson focused on basic movements with a brush."
+          },
+          {
+            "phrase": "two-week study tour",
+            "zhMeaning": "为期两周的研学旅行",
+            "enDefinition": "An educational trip lasting two weeks."
+          }
+        ]
+      }
+    ]
+  }
+]

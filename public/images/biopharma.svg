@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title desc">
+  <title id="title">跨国医药合作概念插画</title>
+  <desc id="desc">酒红色背景、药片和分子结构构成的编辑插画</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#722637"/>
+      <stop offset="1" stop-color="#341c2a"/>
+    </linearGradient>
+    <pattern id="lines" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(24)">
+      <path d="M0 0v26" stroke="#f4e7dd" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="520" fill="url(#bg)"/>
+  <rect width="800" height="520" fill="url(#lines)"/>
+  <circle cx="135" cy="108" r="108" fill="#d6a06c" opacity=".9"/>
+  <circle cx="135" cy="108" r="72" fill="none" stroke="#f5eadf" stroke-width="1.5" opacity=".62"/>
+  <g fill="none" stroke="#f3e9de" stroke-width="2" opacity=".84">
+    <path d="M461 98 545 142 626 100 710 144"/>
+    <path d="M545 142 545 229 626 273 626 100"/>
+    <path d="M461 98 461 186 545 229 545 142"/>
+    <path d="M626 273 710 229 710 144"/>
+  </g>
+  <g fill="#e9d4c2">
+    <circle cx="461" cy="98" r="8"/><circle cx="545" cy="142" r="8"/>
+    <circle cx="626" cy="100" r="8"/><circle cx="710" cy="144" r="8"/>
+    <circle cx="461" cy="186" r="8"/><circle cx="545" cy="229" r="8"/>
+    <circle cx="626" cy="273" r="8"/><circle cx="710" cy="229" r="8"/>
+  </g>
+  <g transform="translate(162 292) rotate(-18)">
+    <rect width="205" height="82" rx="41" fill="#efe2d5"/>
+    <path d="M102.5 0h0c23 0 42 18.4 42 41s-19 41-42 41Z" fill="#9e3e49"/>
+    <path d="M102.5 5v72" stroke="#7b2636" stroke-width="3" opacity=".4"/>
+  </g>
+  <g transform="translate(338 345) rotate(19)">
+    <rect width="156" height="65" rx="32.5" fill="#d4b378"/>
+    <path d="M78 0c18 0 32.5 14.5 32.5 32.5S96 65 78 65Z" fill="#efe2d5"/>
+  </g>
+  <circle cx="244" cy="410" r="34" fill="none" stroke="#e4cda9" stroke-width="9"/>
+  <circle cx="244" cy="410" r="11" fill="#e4cda9"/>
+  <path d="M0 472h800" stroke="#f5eadf" stroke-opacity=".22"/>
+  <text x="42" y="501" fill="#f4e8dc" font-family="Georgia, serif" font-size="20" letter-spacing="4">MEDICINE · ACROSS BORDERS</text>
+</svg>
