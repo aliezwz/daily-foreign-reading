@@ -2520,7 +2520,8 @@ img {
   }
 
   body::before,
-  .print-toolbar {
+  .print-toolbar,
+  #nl-badge-frame {
     display: none !important;
   }
 
