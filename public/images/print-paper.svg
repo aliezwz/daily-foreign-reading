@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="848" viewBox="0 0 600 848">
+  <defs>
+    <radialGradient id="warmth" cx="22%" cy="12%" r="88%">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset="0.58" stop-color="#fdfaf3"/>
+      <stop offset="1" stop-color="#f4eee2"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="848" fill="url(#warmth)"/>
+</svg>

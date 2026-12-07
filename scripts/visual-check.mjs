@@ -108,6 +108,35 @@ try {
   })
   const desktopPage = await desktop.newPage()
   await desktopPage.goto(baseUrl, { waitUntil: 'networkidle' })
+  const currentArticleTargets = await desktopPage.evaluate(() => {
+    const paragraphs = [
+      ...document.querySelectorAll('p[data-paragraph-id]'),
+    ]
+    const healthParagraph = paragraphs.find((paragraph) =>
+      paragraph.textContent?.includes('health'),
+    )
+    const compoundParagraph = paragraphs.find((paragraph) =>
+      paragraph.textContent?.includes('face-to-face'),
+    )
+    const printLink = document.querySelector(
+      '.article-finish a[href^="/print/"]',
+    )
+
+    return {
+      healthParagraphId:
+        healthParagraph?.getAttribute('data-paragraph-id') ?? '',
+      compoundParagraphId:
+        compoundParagraph?.getAttribute('data-paragraph-id') ?? '',
+      printHref: printLink?.getAttribute('href') ?? '',
+    }
+  })
+  if (
+    !currentArticleTargets.healthParagraphId ||
+    !currentArticleTargets.compoundParagraphId ||
+    !currentArticleTargets.printHref
+  ) {
+    throw new Error('无法从当前期次读取视觉检查所需文章信息')
+  }
   const desktopMetrics = await assertNoHorizontalOverflow(
     desktopPage,
     '桌面阅读页',
@@ -134,9 +163,13 @@ try {
     )
   }
 
-  await selectText(desktopPage, 'hainan-p1', "company's")
+  await selectText(
+    desktopPage,
+    currentArticleTargets.healthParagraphId,
+    'health',
+  )
   await desktopPage
-    .locator('mark[data-lexeme-key="word:company"]')
+    .locator('mark[data-lexeme-key="word:health"]')
     .first()
     .waitFor()
   await desktopPage.locator('.word-popover').waitFor()
@@ -145,7 +178,7 @@ try {
   }
   if (
     (await desktopPage
-      .locator('mark[data-lexeme-key="word:company"]')
+      .locator('mark[data-lexeme-key="word:health"]')
       .count()) < 2
   ) {
     throw new Error('同一单词的多个出现位置未同步高亮')
@@ -195,7 +228,7 @@ try {
     .locator('.word-popover .icon-button')
     .click()
   await desktopPage
-    .locator('mark[data-lexeme-key="word:company"]')
+    .locator('mark[data-lexeme-key="word:health"]')
     .first()
     .click()
   await desktopPage.locator('.word-popover').waitFor()
@@ -205,11 +238,12 @@ try {
 
   await selectText(
     desktopPage,
-    'hainan-p4',
-    'put down roots',
+    currentArticleTargets.healthParagraphId,
+    'mental health',
   )
   await desktopPage
-    .locator('mark[data-lexeme-key="phrase:put down roots"]')
+    .locator('mark[data-lexeme-key="phrase:mental health"]')
+    .first()
     .waitFor()
   await desktopPage.locator('.word-popover').waitFor()
   const phraseLabel = await desktopPage
@@ -218,7 +252,7 @@ try {
   const phraseMeaning = await desktopPage
     .locator('.word-popover__meaning')
     .innerText()
-  if (phraseLabel !== '词组释义' || !phraseMeaning.includes('扎根')) {
+  if (phraseLabel !== '词组释义' || !phraseMeaning.includes('心理')) {
     throw new Error(
       `固定搭配解析失败：${phraseLabel} / ${phraseMeaning}`,
     )
@@ -252,11 +286,11 @@ try {
     .click()
   await selectText(
     desktopPage,
-    'hainan-p2',
-    'quality products',
+    currentArticleTargets.healthParagraphId,
+    'International health',
   )
   await desktopPage
-    .locator('mark[data-lexeme-key="phrase:quality products"]')
+    .locator('mark[data-lexeme-key="phrase:international health"]')
     .waitFor()
   await desktopPage.locator('.word-popover').waitFor()
   const unknownPhraseLabel = await desktopPage
@@ -278,7 +312,11 @@ try {
   await desktopPage
     .locator('.word-popover .icon-button')
     .click()
-  await selectText(desktopPage, 'hainan-p12', 'zero-tariff')
+  await selectText(
+    desktopPage,
+    currentArticleTargets.compoundParagraphId,
+    'face-to-face',
+  )
   await desktopPage.locator('.word-popover').waitFor()
   const compoundLabel = await desktopPage
     .locator('.word-popover__source')
@@ -288,7 +326,7 @@ try {
     .innerText()
   if (
     compoundLabel !== '本文词义' ||
-    !compoundMeaning.includes('零关税')
+    !compoundMeaning.includes('面对面')
   ) {
     throw new Error(
       `连字符复合词解析失败：${compoundLabel} / ${compoundMeaning}`,
@@ -312,14 +350,13 @@ try {
     path: resolve(outputDir, 'wordbook-desktop.png'),
   })
 
-  await desktopPage.goto(
-    `${baseUrl}/print/2026-12-06/hainan-ftp-opportunities`,
-    { waitUntil: 'networkidle' },
-  )
+  await desktopPage.goto(`${baseUrl}${currentArticleTargets.printHref}`, {
+    waitUntil: 'networkidle',
+  })
   await desktopPage.screenshot({
     path: resolve(outputDir, 'print-desktop.png'),
   })
-  const pdfPath = resolve(outputDir, 'hainan-study-sheet.pdf')
+  const pdfPath = resolve(outputDir, 'current-study-sheet.pdf')
   await desktopPage.pdf({
     path: pdfPath,
     format: 'A4',
@@ -353,9 +390,16 @@ try {
   await mobilePage
     .getByRole('button', { name: '原文', exact: true })
     .click()
-  await selectText(mobilePage, 'hainan-p1', 'HAIKOU')
+  const mobileParagraphId = await mobilePage
+    .locator('p[data-paragraph-id]')
+    .first()
+    .getAttribute('data-paragraph-id')
+  if (!mobileParagraphId) {
+    throw new Error('手机页面未找到正文段落')
+  }
+  await selectText(mobilePage, mobileParagraphId, 'health')
   await mobilePage
-    .locator('mark[data-lexeme-key="word:haikou"]')
+    .locator('mark[data-lexeme-key="word:health"]')
     .first()
     .waitFor()
   await mobilePage.locator('.word-popover').waitFor()

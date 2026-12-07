@@ -1,4 +1,4 @@
-import { useEffect, useMemo } from 'react'
+import { useEffect, useMemo, useState } from 'react'
 import { ArrowLeft, Printer } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import { findArticle } from '../content'
@@ -16,6 +16,7 @@ export function PrintPage() {
     () => deriveVocabulary(marksByArticle),
     [marksByArticle],
   )
+  const [includePaperTint, setIncludePaperTint] = useState(true)
 
   useEffect(() => {
     if (!result) return
@@ -41,11 +42,30 @@ export function PrintPage() {
           返回阅读页
         </Link>
         <span>在打印窗口中选择“另存为 PDF”</span>
+        <label className="print-toolbar__background">
+          <input
+            type="checkbox"
+            checked={includePaperTint}
+            onChange={(event) =>
+              setIncludePaperTint(event.target.checked)
+            }
+          />
+          包含纸张底色
+        </label>
         <button type="button" onClick={() => window.print()}>
           <Printer size={17} />
           打印 / 保存 PDF
         </button>
       </div>
+
+      {includePaperTint && (
+        <img
+          className="print-paper-tint"
+          src="/images/print-paper.svg"
+          alt=""
+          aria-hidden="true"
+        />
+      )}
 
       <main className="print-sheet">
         <header className="print-cover">
