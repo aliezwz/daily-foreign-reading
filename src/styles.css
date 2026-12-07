@@ -1716,6 +1716,17 @@ img {
   border: 1px solid rgba(255, 255, 255, 0.34);
 }
 
+.print-toolbar button:disabled {
+  cursor: wait;
+  opacity: 0.58;
+}
+
+.print-toolbar__download {
+  color: #20251f;
+  background: #f2eadb;
+  border-color: #f2eadb !important;
+}
+
 .print-toolbar__background {
   display: inline-flex;
   gap: 7px;
@@ -1745,6 +1756,20 @@ img {
   color: #1c211d;
   background: #fdfaf3;
   box-shadow: 0 16px 50px rgba(32, 37, 31, 0.2);
+}
+
+.print-sheet--plain {
+  background: #fff;
+}
+
+.print-export-error {
+  width: min(210mm, 100%);
+  margin: 14px auto 0;
+  padding: 10px 14px;
+  border-left: 3px solid var(--red);
+  color: var(--red-dark);
+  background: rgba(255, 255, 255, 0.72);
+  font-size: 12px;
 }
 
 .print-cover {

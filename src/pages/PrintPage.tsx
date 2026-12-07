@@ -1,7 +1,13 @@
-import { useEffect, useMemo, useState } from 'react'
-import { ArrowLeft, Printer } from 'lucide-react'
+import {
+  useEffect,
+  useMemo,
+  useRef,
+  useState,
+} from 'react'
+import { ArrowLeft, Download, Printer } from 'lucide-react'
 import { Link, useParams } from 'react-router-dom'
 import { findArticle } from '../content'
+import { downloadPrintPdf } from '../lib/export-print-pdf'
 import { deriveVocabulary } from '../lib/vocabulary'
 import { useLearningStore } from '../store/useLearningStore'
 import { NotFoundPage } from '../components/NotFoundPage'
@@ -17,6 +23,9 @@ export function PrintPage() {
     [marksByArticle],
   )
   const [includePaperTint, setIncludePaperTint] = useState(true)
+  const [isExporting, setIsExporting] = useState(false)
+  const [exportError, setExportError] = useState('')
+  const sheetRef = useRef<HTMLElement>(null)
 
   useEffect(() => {
     if (!result) return
@@ -30,6 +39,22 @@ export function PrintPage() {
   if (!result) return <NotFoundPage />
 
   const { article, edition } = result
+  const handleDownloadPdf = async () => {
+    if (!sheetRef.current) return
+    setIsExporting(true)
+    setExportError('')
+    try {
+      await downloadPrintPdf(
+        sheetRef.current,
+        `${article.titleZh}｜学习稿`,
+        includePaperTint,
+      )
+    } catch {
+      setExportError('PDF 生成失败，请重试或使用系统打印。')
+    } finally {
+      setIsExporting(false)
+    }
+  }
 
   return (
     <div className="print-page">
@@ -41,7 +66,7 @@ export function PrintPage() {
           <ArrowLeft size={17} />
           返回阅读页
         </Link>
-        <span>在打印窗口中选择“另存为 PDF”</span>
+        <span>下载 PDF 会自动使用文章标题作为文件名</span>
         <label className="print-toolbar__background">
           <input
             type="checkbox"
@@ -52,9 +77,22 @@ export function PrintPage() {
           />
           包含纸张底色
         </label>
-        <button type="button" onClick={() => window.print()}>
+        <button
+          className="print-toolbar__download"
+          type="button"
+          onClick={handleDownloadPdf}
+          disabled={isExporting}
+        >
+          <Download size={17} />
+          {isExporting ? '正在生成…' : '下载 PDF'}
+        </button>
+        <button
+          className="print-toolbar__system-print"
+          type="button"
+          onClick={() => window.print()}
+        >
           <Printer size={17} />
-          打印 / 保存 PDF
+          系统打印
         </button>
       </div>
 
@@ -67,7 +105,12 @@ export function PrintPage() {
         />
       )}
 
-      <main className="print-sheet">
+      <main
+        className={`print-sheet${
+          includePaperTint ? '' : ' print-sheet--plain'
+        }`}
+        ref={sheetRef}
+      >
         <header className="print-cover">
           <div className="print-cover__top">
             <span>晨读外刊 · 精读学习稿</span>
@@ -172,6 +215,12 @@ export function PrintPage() {
           </footer>
         </section>
       </main>
+
+      {exportError && (
+        <p className="print-export-error" role="status">
+          {exportError}
+        </p>
+      )}
     </div>
   )
 }
