@@ -2526,6 +2526,19 @@ img {
     break-inside: avoid;
   }
 
+  .print-paragraph {
+    grid-template-columns: 7mm minmax(0, 1.32fr) minmax(0, 0.9fr);
+    gap: 4mm;
+  }
+
+  .print-paragraph__number {
+    display: block;
+  }
+
+  .print-paragraph__chinese {
+    margin-top: 0;
+  }
+
   a {
     color: inherit;
     text-decoration: none;

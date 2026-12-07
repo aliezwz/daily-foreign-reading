@@ -9,6 +9,14 @@
   directory = "netlify/functions"
   node_bundler = "esbuild"
 
+[images]
+  remote_images = [
+    'https://global\.unitednations\.entermediadb\.net/.*',
+    'https://ourworldindata\.org/.*',
+    'https://images\.theconversation\.com/.*',
+    'https://www\.sciencedaily\.com/.*'
+  ]
+
 [dev]
   command = "npm run dev -- --port 5173"
   targetPort = 5173

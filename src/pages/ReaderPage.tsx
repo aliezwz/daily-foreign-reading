@@ -19,6 +19,10 @@ import { ArticleText } from '../components/ArticleText'
 import { SiteHeader } from '../components/SiteHeader'
 import { WordPopover } from '../components/WordPopover'
 import { resolveEdition } from '../content'
+import {
+  articleImageUrl,
+  fallbackImageForTopic,
+} from '../lib/article-image'
 import { downloadMarkdown } from '../lib/export-markdown'
 import { deriveVocabulary } from '../lib/vocabulary'
 import { useLearningStore } from '../store/useLearningStore'
@@ -65,6 +69,8 @@ export function ReaderPage() {
   const [selectedLexeme, setSelectedLexeme] =
     useState<SelectedLexeme | null>(null)
   const [exportNotice, setExportNotice] = useState('')
+  const [failedImageArticleId, setFailedImageArticleId] =
+    useState('')
 
   useEffect(() => {
     let timer = 0
@@ -87,6 +93,10 @@ export function ReaderPage() {
     edition.articles.find((article) => article.id === storedArticleId) ??
     edition.articles[0]
   const marks = marksByArticle[activeArticle.id] ?? []
+  const imageSource =
+    failedImageArticleId === activeArticle.id
+      ? fallbackImageForTopic(activeArticle.topic)
+      : articleImageUrl(activeArticle.image)
   const vocabulary = useMemo(
     () => deriveVocabulary(marksByArticle),
     [marksByArticle],
@@ -235,8 +245,12 @@ export function ReaderPage() {
 
             <figure className="article-hero__visual">
               <img
-                src={activeArticle.image}
+                key={activeArticle.id}
+                src={imageSource}
                 alt={activeArticle.imageAlt}
+                onError={() =>
+                  setFailedImageArticleId(activeArticle.id)
+                }
               />
             </figure>
           </header>
